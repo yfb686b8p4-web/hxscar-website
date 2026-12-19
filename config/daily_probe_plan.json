@@ -2,7 +2,9 @@
   "version": 1,
   "platforms": [
     "豆包",
-    "元宝"
+    "元宝",
+    "DeepSeek",
+    "通义千问"
   ],
   "rotating_keywords_per_day": 2,
   "guardrails": [

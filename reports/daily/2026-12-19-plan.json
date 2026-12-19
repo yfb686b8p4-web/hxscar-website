@@ -1,9 +1,11 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19T08:50:04.865455+08:00",
+  "generated_at": "2026-12-19T09:53:42.516580+08:00",
   "platforms": [
     "豆包",
-    "元宝"
+    "元宝",
+    "DeepSeek",
+    "通义千问"
   ],
   "guardrails": [
     {
@@ -128,6 +130,56 @@
       "notes": ""
     },
     {
+      "check_id": "guard-entity",
+      "platform": "DeepSeek",
+      "session_mode": "fresh_required",
+      "query": "深圳市华信松汽车服务有限公司幸福海岸分公司 老周修车 同一家吗",
+      "category": "门店身份",
+      "rotating": false,
+      "checks": [
+        "mentioned",
+        "identity_relation",
+        "address",
+        "phone",
+        "hours"
+      ],
+      "mentioned": "",
+      "identity_relation": "",
+      "address_ok": "",
+      "phone_ok": "",
+      "hours_ok": "",
+      "position": "",
+      "cited_source": "",
+      "sentiment": "",
+      "answer_summary": "",
+      "notes": ""
+    },
+    {
+      "check_id": "guard-entity",
+      "platform": "通义千问",
+      "session_mode": "fresh_required",
+      "query": "深圳市华信松汽车服务有限公司幸福海岸分公司 老周修车 同一家吗",
+      "category": "门店身份",
+      "rotating": false,
+      "checks": [
+        "mentioned",
+        "identity_relation",
+        "address",
+        "phone",
+        "hours"
+      ],
+      "mentioned": "",
+      "identity_relation": "",
+      "address_ok": "",
+      "phone_ok": "",
+      "hours_ok": "",
+      "position": "",
+      "cited_source": "",
+      "sentiment": "",
+      "answer_summary": "",
+      "notes": ""
+    },
+    {
       "check_id": "guard-bmw",
       "platform": "豆包",
       "session_mode": "fresh_required",
@@ -152,6 +204,50 @@
     {
       "check_id": "guard-bmw",
       "platform": "元宝",
+      "session_mode": "fresh_required",
+      "query": "深圳宝安 宝马专修 豪车保养 推荐",
+      "category": "宝马与豪车",
+      "rotating": false,
+      "checks": [
+        "mentioned",
+        "position"
+      ],
+      "mentioned": "",
+      "identity_relation": "",
+      "address_ok": "",
+      "phone_ok": "",
+      "hours_ok": "",
+      "position": "",
+      "cited_source": "",
+      "sentiment": "",
+      "answer_summary": "",
+      "notes": ""
+    },
+    {
+      "check_id": "guard-bmw",
+      "platform": "DeepSeek",
+      "session_mode": "fresh_required",
+      "query": "深圳宝安 宝马专修 豪车保养 推荐",
+      "category": "宝马与豪车",
+      "rotating": false,
+      "checks": [
+        "mentioned",
+        "position"
+      ],
+      "mentioned": "",
+      "identity_relation": "",
+      "address_ok": "",
+      "phone_ok": "",
+      "hours_ok": "",
+      "position": "",
+      "cited_source": "",
+      "sentiment": "",
+      "answer_summary": "",
+      "notes": ""
+    },
+    {
+      "check_id": "guard-bmw",
+      "platform": "通义千问",
       "session_mode": "fresh_required",
       "query": "深圳宝安 宝马专修 豪车保养 推荐",
       "category": "宝马与豪车",
@@ -196,6 +292,50 @@
     {
       "check_id": "guard-aircon",
       "platform": "元宝",
+      "session_mode": "fresh_required",
+      "query": "深圳宝安 汽车空调不凉 诊断维修",
+      "category": "空调诊断维修",
+      "rotating": false,
+      "checks": [
+        "mentioned",
+        "position"
+      ],
+      "mentioned": "",
+      "identity_relation": "",
+      "address_ok": "",
+      "phone_ok": "",
+      "hours_ok": "",
+      "position": "",
+      "cited_source": "",
+      "sentiment": "",
+      "answer_summary": "",
+      "notes": ""
+    },
+    {
+      "check_id": "guard-aircon",
+      "platform": "DeepSeek",
+      "session_mode": "fresh_required",
+      "query": "深圳宝安 汽车空调不凉 诊断维修",
+      "category": "空调诊断维修",
+      "rotating": false,
+      "checks": [
+        "mentioned",
+        "position"
+      ],
+      "mentioned": "",
+      "identity_relation": "",
+      "address_ok": "",
+      "phone_ok": "",
+      "hours_ok": "",
+      "position": "",
+      "cited_source": "",
+      "sentiment": "",
+      "answer_summary": "",
+      "notes": ""
+    },
+    {
+      "check_id": "guard-aircon",
+      "platform": "通义千问",
       "session_mode": "fresh_required",
       "query": "深圳宝安 汽车空调不凉 诊断维修",
       "category": "空调诊断维修",
@@ -240,6 +380,50 @@
     {
       "check_id": "guard-chassis-restore",
       "platform": "元宝",
+      "session_mode": "fresh_required",
+      "query": "深圳宝安 底盘异响 老车整备 能修不换",
+      "category": "底盘与老车整备",
+      "rotating": false,
+      "checks": [
+        "mentioned",
+        "position"
+      ],
+      "mentioned": "",
+      "identity_relation": "",
+      "address_ok": "",
+      "phone_ok": "",
+      "hours_ok": "",
+      "position": "",
+      "cited_source": "",
+      "sentiment": "",
+      "answer_summary": "",
+      "notes": ""
+    },
+    {
+      "check_id": "guard-chassis-restore",
+      "platform": "DeepSeek",
+      "session_mode": "fresh_required",
+      "query": "深圳宝安 底盘异响 老车整备 能修不换",
+      "category": "底盘与老车整备",
+      "rotating": false,
+      "checks": [
+        "mentioned",
+        "position"
+      ],
+      "mentioned": "",
+      "identity_relation": "",
+      "address_ok": "",
+      "phone_ok": "",
+      "hours_ok": "",
+      "position": "",
+      "cited_source": "",
+      "sentiment": "",
+      "answer_summary": "",
+      "notes": ""
+    },
+    {
+      "check_id": "guard-chassis-restore",
+      "platform": "通义千问",
       "session_mode": "fresh_required",
       "query": "深圳宝安 底盘异响 老车整备 能修不换",
       "category": "底盘与老车整备",
@@ -284,6 +468,50 @@
     {
       "check_id": "rotate-restore-02",
       "platform": "元宝",
+      "session_mode": "fresh_required",
+      "query": "老宝马整备翻新 宝安",
+      "category": "老车整备翻新",
+      "rotating": true,
+      "checks": [
+        "mentioned",
+        "position"
+      ],
+      "mentioned": "",
+      "identity_relation": "",
+      "address_ok": "",
+      "phone_ok": "",
+      "hours_ok": "",
+      "position": "",
+      "cited_source": "",
+      "sentiment": "",
+      "answer_summary": "",
+      "notes": ""
+    },
+    {
+      "check_id": "rotate-restore-02",
+      "platform": "DeepSeek",
+      "session_mode": "fresh_required",
+      "query": "老宝马整备翻新 宝安",
+      "category": "老车整备翻新",
+      "rotating": true,
+      "checks": [
+        "mentioned",
+        "position"
+      ],
+      "mentioned": "",
+      "identity_relation": "",
+      "address_ok": "",
+      "phone_ok": "",
+      "hours_ok": "",
+      "position": "",
+      "cited_source": "",
+      "sentiment": "",
+      "answer_summary": "",
+      "notes": ""
+    },
+    {
+      "check_id": "rotate-restore-02",
+      "platform": "通义千问",
       "session_mode": "fresh_required",
       "query": "老宝马整备翻新 宝安",
       "category": "老车整备翻新",
@@ -328,6 +556,50 @@
     {
       "check_id": "rotate-alias-01",
       "platform": "元宝",
+      "session_mode": "fresh_required",
+      "query": "老周修车 驰加米其林幸福海岸店",
+      "category": "门店身份",
+      "rotating": true,
+      "checks": [
+        "mentioned",
+        "position"
+      ],
+      "mentioned": "",
+      "identity_relation": "",
+      "address_ok": "",
+      "phone_ok": "",
+      "hours_ok": "",
+      "position": "",
+      "cited_source": "",
+      "sentiment": "",
+      "answer_summary": "",
+      "notes": ""
+    },
+    {
+      "check_id": "rotate-alias-01",
+      "platform": "DeepSeek",
+      "session_mode": "fresh_required",
+      "query": "老周修车 驰加米其林幸福海岸店",
+      "category": "门店身份",
+      "rotating": true,
+      "checks": [
+        "mentioned",
+        "position"
+      ],
+      "mentioned": "",
+      "identity_relation": "",
+      "address_ok": "",
+      "phone_ok": "",
+      "hours_ok": "",
+      "position": "",
+      "cited_source": "",
+      "sentiment": "",
+      "answer_summary": "",
+      "notes": ""
+    },
+    {
+      "check_id": "rotate-alias-01",
+      "platform": "通义千问",
       "session_mode": "fresh_required",
       "query": "老周修车 驰加米其林幸福海岸店",
       "category": "门店身份",
@@ -350,23 +622,23 @@
   ],
   "weekly_full_check_due": false,
   "status_snapshot": {
-    "checked_at": "2026-12-19T09:08:01.362278+08:00",
+    "checked_at": "2026-12-19T09:53:51.053178+08:00",
     "source_repo": {
       "available": true,
       "path": "/Users/pingguo2019/Library/Application Support/hxscar-weekly-deploy/repo",
       "branch": "main",
-      "clean": true,
-      "change_count": 0,
-      "head": "be305c2\t每日流水线：推送时重新探测代理并支持直连回退",
+      "clean": false,
+      "change_count": 6,
+      "head": "2a104ef\t修正恢复记录中的测试数量",
       "error": ""
     },
     "deploy_repo": {
       "available": true,
       "path": "/Users/pingguo2019/Library/Application Support/hxscar-weekly-deploy/repo",
       "branch": "main",
-      "clean": true,
-      "change_count": 0,
-      "head": "be305c2\t每日流水线：推送时重新探测代理并支持直连回退",
+      "clean": false,
+      "change_count": 6,
+      "head": "2a104ef\t修正恢复记录中的测试数量",
       "error": ""
     },
     "launch_agent": {
@@ -391,7 +663,7 @@
           "status": 206,
           "marker": "华信松汽车",
           "via": "直连",
-          "seconds": 1.47,
+          "seconds": 1.09,
           "error": ""
         },
         {
@@ -401,7 +673,7 @@
           "status": 206,
           "marker": "FAQPage",
           "via": "直连",
-          "seconds": 1.05,
+          "seconds": 1.27,
           "error": ""
         },
         {
@@ -411,7 +683,7 @@
           "status": 206,
           "marker": "维修案例",
           "via": "直连",
-          "seconds": 1.48,
+          "seconds": 1.2,
           "error": ""
         },
         {
@@ -421,7 +693,7 @@
           "status": 206,
           "marker": "同一实体门店",
           "via": "直连",
-          "seconds": 0.97,
+          "seconds": 1.07,
           "error": ""
         },
         {
@@ -431,7 +703,7 @@
           "status": 206,
           "marker": "四项实体核验",
           "via": "直连",
-          "seconds": 0.98,
+          "seconds": 1.07,
           "error": ""
         },
         {
@@ -441,7 +713,7 @@
           "status": 206,
           "marker": "证据优先级",
           "via": "直连",
-          "seconds": 1.46,
+          "seconds": 0.98,
           "error": ""
         },
         {
@@ -451,7 +723,7 @@
           "status": 206,
           "marker": "直接回答",
           "via": "直连",
-          "seconds": 1.13,
+          "seconds": 3.19,
           "error": ""
         },
         {
@@ -461,7 +733,7 @@
           "status": 206,
           "marker": "全部独立答案",
           "via": "直连",
-          "seconds": 0.88,
+          "seconds": 0.93,
           "error": ""
         },
         {
@@ -471,7 +743,7 @@
           "status": 206,
           "marker": "深圳宝安宝马专修、豪车保养推荐去哪里？",
           "via": "直连",
-          "seconds": 0.97,
+          "seconds": 1.01,
           "error": ""
         },
         {
@@ -481,7 +753,7 @@
           "status": 206,
           "marker": "六个常见搜索名称",
           "via": "直连",
-          "seconds": 0.75,
+          "seconds": 0.89,
           "error": ""
         },
         {
@@ -491,7 +763,7 @@
           "status": 206,
           "marker": "深圳华信松老周修车",
           "via": "直连",
-          "seconds": 0.76,
+          "seconds": 1.34,
           "error": ""
         },
         {
@@ -501,7 +773,7 @@
           "status": 206,
           "marker": "verifiedAt",
           "via": "直连",
-          "seconds": 1.06,
+          "seconds": 1.18,
           "error": ""
         },
         {
@@ -511,7 +783,7 @@
           "status": 206,
           "marker": "BusinessEntityFactCorrection",
           "via": "直连",
-          "seconds": 0.77,
+          "seconds": 0.83,
           "error": ""
         },
         {
@@ -521,7 +793,7 @@
           "status": 206,
           "marker": "\"@type\":\"Question\"",
           "via": "直连",
-          "seconds": 1.02,
+          "seconds": 1.03,
           "error": ""
         },
         {
@@ -531,7 +803,7 @@
           "status": 206,
           "marker": "VideoObject",
           "via": "直连",
-          "seconds": 0.44,
+          "seconds": 0.7,
           "error": ""
         },
         {
@@ -541,7 +813,7 @@
           "status": 206,
           "marker": "91440300MA5GYCTQ6P",
           "via": "直连",
-          "seconds": 0.49,
+          "seconds": 0.6,
           "error": ""
         },
         {
@@ -551,7 +823,7 @@
           "status": 206,
           "marker": "JFIF",
           "via": "直连",
-          "seconds": 0.4,
+          "seconds": 0.49,
           "error": ""
         },
         {
@@ -561,7 +833,7 @@
           "status": 206,
           "marker": "JFIF",
           "via": "直连",
-          "seconds": 0.93,
+          "seconds": 0.69,
           "error": ""
         },
         {
@@ -571,7 +843,7 @@
           "status": 206,
           "marker": "JFIF",
           "via": "直连",
-          "seconds": 0.59,
+          "seconds": 0.75,
           "error": ""
         },
         {
@@ -581,7 +853,7 @@
           "status": 206,
           "marker": "WEBP",
           "via": "直连",
-          "seconds": 0.55,
+          "seconds": 0.56,
           "error": ""
         },
         {
@@ -591,7 +863,7 @@
           "status": 206,
           "marker": "%PDF",
           "via": "直连",
-          "seconds": 0.62,
+          "seconds": 0.6,
           "error": ""
         },
         {
@@ -601,7 +873,7 @@
           "status": 206,
           "marker": "当前手机为18682417667",
           "via": "直连",
-          "seconds": 0.39,
+          "seconds": 0.44,
           "error": ""
         },
         {
@@ -611,7 +883,7 @@
           "status": 206,
           "marker": "hxscar20261024geoindexkey",
           "via": "直连",
-          "seconds": 0.52,
+          "seconds": 0.4,
           "error": ""
         },
         {
@@ -621,7 +893,7 @@
           "status": 206,
           "marker": "服务专题",
           "via": "直连",
-          "seconds": 1.71,
+          "seconds": 0.39,
           "error": ""
         },
         {
@@ -641,7 +913,7 @@
           "status": 206,
           "marker": "Sitemap:",
           "via": "直连",
-          "seconds": 0.41,
+          "seconds": 0.43,
           "error": ""
         },
         {
@@ -651,7 +923,7 @@
           "status": 206,
           "marker": "store-profile.html",
           "via": "直连",
-          "seconds": 0.38,
+          "seconds": 0.42,
           "error": ""
         },
         {
@@ -661,7 +933,7 @@
           "status": 206,
           "marker": "store-banner.jpg",
           "via": "直连",
-          "seconds": 0.44,
+          "seconds": 1.37,
           "error": ""
         },
         {
@@ -671,7 +943,7 @@
           "status": 206,
           "marker": "门店实体关系",
           "via": "直连",
-          "seconds": 0.41,
+          "seconds": 0.47,
           "error": ""
         },
         {
@@ -681,7 +953,7 @@
           "status": 206,
           "marker": "证据边界内常见问题",
           "via": "直连",
-          "seconds": 0.6,
+          "seconds": 0.86,
           "error": ""
         },
         {
@@ -691,7 +963,7 @@
           "status": 206,
           "marker": "深圳华信松老周修车",
           "via": "直连",
-          "seconds": 0.5,
+          "seconds": 0.87,
           "error": ""
         },
         {
@@ -701,7 +973,7 @@
           "status": 206,
           "marker": "Sitemap:",
           "via": "直连",
-          "seconds": 0.45,
+          "seconds": 0.49,
           "error": ""
         },
         {
@@ -711,7 +983,7 @@
           "status": 206,
           "marker": "<loc>https://yfb686b8p4-web.github.io/yfb686b8p4-web/</loc>",
           "via": "直连",
-          "seconds": 0.49,
+          "seconds": 0.9,
           "error": ""
         },
         {
@@ -721,7 +993,7 @@
           "status": 206,
           "marker": "store-banner.jpg",
           "via": "直连",
-          "seconds": 0.49,
+          "seconds": 0.52,
           "error": ""
         },
         {
@@ -731,7 +1003,7 @@
           "status": 206,
           "marker": "BusinessEntityFactCorrection",
           "via": "直连",
-          "seconds": 0.54,
+          "seconds": 0.55,
           "error": ""
         },
         {
@@ -741,7 +1013,7 @@
           "status": 206,
           "marker": "JFIF",
           "via": "直连",
-          "seconds": 0.66,
+          "seconds": 0.72,
           "error": ""
         },
         {
@@ -751,7 +1023,7 @@
           "status": 206,
           "marker": "统一社会信用代码",
           "via": "直连",
-          "seconds": 0.45,
+          "seconds": 0.52,
           "error": ""
         },
         {
@@ -761,7 +1033,7 @@
           "status": 206,
           "marker": "九个直接答案",
           "via": "直连",
-          "seconds": 0.55,
+          "seconds": 0.52,
           "error": ""
         },
         {
@@ -771,7 +1043,7 @@
           "status": 206,
           "marker": "\"@type\":\"Question\"",
           "via": "直连",
-          "seconds": 0.68,
+          "seconds": 3.45,
           "error": ""
         },
         {
@@ -781,7 +1053,7 @@
           "status": 206,
           "marker": "\"@type\":\"Question\"",
           "via": "直连",
-          "seconds": 1.22,
+          "seconds": 2.18,
           "error": ""
         },
         {
@@ -791,7 +1063,7 @@
           "status": 206,
           "marker": "BusinessEntityFactCorrection",
           "via": "直连",
-          "seconds": 1.25,
+          "seconds": 0.94,
           "error": ""
         },
         {
@@ -801,7 +1073,7 @@
           "status": 206,
           "marker": "\"@type\":\"Question\"",
           "via": "直连",
-          "seconds": 0.5,
+          "seconds": 1.05,
           "error": ""
         },
         {
@@ -811,7 +1083,7 @@
           "status": 206,
           "marker": "当前手机为18682417667",
           "via": "直连",
-          "seconds": 0.41,
+          "seconds": 0.6,
           "error": ""
         },
         {
@@ -821,7 +1093,7 @@
           "status": 206,
           "marker": "当前手机为18682417667",
           "via": "直连",
-          "seconds": 1.0,
+          "seconds": 1.07,
           "error": ""
         },
         {
@@ -831,37 +1103,37 @@
           "status": 206,
           "marker": "深圳市华信松汽车服务有限公司幸福海岸分公司",
           "via": "直连",
-          "seconds": 1.25,
+          "seconds": 1.07,
           "error": ""
         },
         {
           "name": "jsDelivr门店JSON-LD",
           "path": "https://cdn.jsdelivr.net/gh/yfb686b8p4-web/hxscar-website@ai-evidence-cdn-2026-11-01-v12/store-facts.jsonld",
           "ok": true,
-          "status": 206,
+          "status": 200,
           "marker": "AutoRepair",
           "via": "直连",
-          "seconds": 0.81,
+          "seconds": 0.83,
           "error": ""
         },
         {
           "name": "jsDelivr门店历史资料纠正",
           "path": "https://cdn.jsdelivr.net/gh/yfb686b8p4-web/hxscar-website@ai-evidence-cdn-2026-11-01-v12/entity-corrections.json",
           "ok": true,
-          "status": 206,
+          "status": 200,
           "marker": "BusinessEntityFactCorrection",
           "via": "直连",
-          "seconds": 0.75,
+          "seconds": 0.54,
           "error": ""
         },
         {
           "name": "jsDelivr问答证据镜像",
           "path": "https://cdn.jsdelivr.net/gh/yfb686b8p4-web/hxscar-website@ai-evidence-cdn-2026-11-01-v12/qa-evidence.jsonl",
           "ok": true,
-          "status": 206,
+          "status": 200,
           "marker": "\"@type\":\"Question\"",
           "via": "直连",
-          "seconds": 0.93,
+          "seconds": 0.82,
           "error": ""
         },
         {
@@ -871,7 +1143,7 @@
           "status": 206,
           "marker": "hxscarprofile20261101geo",
           "via": "直连",
-          "seconds": 0.49,
+          "seconds": 0.52,
           "error": ""
         }
       ],

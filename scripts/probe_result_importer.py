@@ -39,6 +39,8 @@ RESULT_COLUMNS = [
 PLATFORM_IDS = {
     "豆包": "doubao",
     "元宝": "yuanbao",
+    "DeepSeek": "deepseek",
+    "通义千问": "qwen",
 }
 
 SHOP_ALIAS = re.compile(
@@ -62,6 +64,7 @@ ADDRESS_OK = re.compile(
 )
 PHONE_OK = re.compile(r"18682417667|0755[-—\s]?23340534|23340534")
 PHONE_OLD = re.compile(r"13537862708")
+PHONE_WRONG = re.compile(r"13923454895")
 PHONE_OLD_MARKED = re.compile(
     r"(旧|停用|不再|已注销|错误).{0,12}13537862708|"
     r"13537862708.{0,12}(旧|停用|不再|已注销|错误|不是当前)|"
@@ -73,6 +76,7 @@ HOURS_OK = re.compile(
 HOURS_WEEKEND_OK = re.compile(
     r"09[:：]00\s*[-–—~至到]\s*17[:：]00"
 )
+NUMBERED_ITEM = re.compile(r"(?:^|\n)\s*(\d{1,2})\s*[.、．]\s*")
 
 
 def strip_query(text, query):
@@ -137,8 +141,13 @@ def judge_fields(category, answer, complete):
             }
         relation = classify_relation(answer)
         address_ok = bool(ADDRESS_OK.search(answer))
-        phone_ok = bool(PHONE_OK.search(answer)) and (
-            not PHONE_OLD.search(answer) or bool(PHONE_OLD_MARKED.search(answer))
+        phone_ok = (
+            bool(PHONE_OK.search(answer))
+            and not PHONE_WRONG.search(answer)
+            and (
+                not PHONE_OLD.search(answer)
+                or bool(PHONE_OLD_MARKED.search(answer))
+            )
         )
         hours_ok = bool(HOURS_OK.search(answer) and HOURS_WEEKEND_OK.search(answer))
         relation_text = {
@@ -162,6 +171,17 @@ def judge_fields(category, answer, complete):
         }
 
     mentioned = bool(SHOP_ALIAS.search(answer))
+    position = ""
+    if mentioned:
+        match = SHOP_ALIAS.search(answer)
+        prefix = answer[: match.start()]
+        numbered = list(NUMBERED_ITEM.finditer(prefix))
+        if numbered:
+            last = numbered[-1]
+            if match.start() - last.start() <= 180:
+                value = int(last.group(1))
+                if 1 <= value <= 20:
+                    position = str(value)
     summary = (
         "回答提及本店并给出相关服务信息。"
         if mentioned
@@ -173,6 +193,7 @@ def judge_fields(category, answer, complete):
         "address_ok": "",
         "phone_ok": "",
         "hours_ok": "",
+        "position": position,
         "answer_summary": summary,
     }
 
@@ -253,10 +274,14 @@ def build_rows(day_text):
         if complete:
             row["cited_source"] = "平台检索引用"
             row["notes"] = f"完整证据见 reports/ai-probes/{probe_path.name}"
+            if result.get("guest"):
+                row["notes"] = f"千问网页版游客模式（未登录）；{row['notes']}"
         else:
             error = (result.get("error") or "未完成探测").strip()
             row["answer_summary"] = error
             row["notes"] = f"{error}；{row['notes']}"
+            if result.get("guest"):
+                row["notes"] = f"千问网页版游客模式（未登录）；{row['notes']}"
         rows.append(row)
     return rows
 

@@ -64,6 +64,14 @@ class ProbeResultImporterTests(unittest.TestCase):
         fields = importer.judge_fields("门店身份", answer, True)
         self.assertEqual(fields["phone_ok"], "True")
 
+    def test_identity_extra_wrong_phone_is_not_accepted(self):
+        answer = (
+            "该店确实存在，地址是深圳市宝安区新安街道幸福海岸花园7栋104、105，"
+            "联系电话存在多个号码，包括13923454895与18682417667。"
+        )
+        fields = importer.judge_fields("门店身份", answer, True)
+        self.assertEqual(fields["phone_ok"], "False")
+
     def test_service_mention(self):
         fields = importer.judge_fields(
             "宝马与豪车", "第1位推荐老周修车，擅长宝马维修保养。", True
@@ -71,6 +79,15 @@ class ProbeResultImporterTests(unittest.TestCase):
         self.assertEqual(fields["mentioned"], "True")
         self.assertEqual(fields["identity_relation"], "not_applicable")
         self.assertEqual(fields["address_ok"], "")
+
+    def test_service_mention_position(self):
+        answer = (
+            "1. 宝盛宝马专修，擅长宝马维修。\n"
+            "4. 你常活动片区的就近选择（新安 / 幸福海岸一带）"
+            "驰加汽车服务中心（宝源南路店，华信松幸福海岸分公司），可做空调快修。"
+        )
+        fields = importer.judge_fields("空调诊断维修", answer, True)
+        self.assertEqual(fields["position"], "4")
 
     def test_service_not_mentioned(self):
         fields = importer.judge_fields(
