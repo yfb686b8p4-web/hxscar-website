@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-06",
+  "checked_at": "2026-12-19",
   "passed": true,
   "data_counts": {
     "faqs": 142,
@@ -15,9 +15,9 @@
   },
   "pages": {
     "index.html": {
-      "bytes": 67722,
-      "han_chars": 9086,
-      "visible_han_chars": 5194,
+      "bytes": 67511,
+      "han_chars": 9032,
+      "visible_han_chars": 5159,
       "json_ld_blocks": 3,
       "schema_types": [
         "AutoRepair",

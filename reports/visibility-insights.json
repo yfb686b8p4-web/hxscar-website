@@ -1,36 +1,23 @@
 {
-  "generated_at": "2026-11-01",
+  "generated_at": "2026-12-19",
   "source": "reports/daily/latest.json",
-  "source_generated_at": "2026-11-01T01:01:25.477137+08:00",
+  "source_generated_at": "2026-11-10T09:10:51.883512+08:00",
   "overall": {
     "total": 12,
-    "completed": 12,
-    "pending": 0,
-    "mentioned": 6,
-    "mention_rate": 50.0,
-    "effective_hits": 4,
-    "effective_hit_rate": 33.3
+    "completed": 6,
+    "pending": 6,
+    "mentioned": 2,
+    "mention_rate": 33.3,
+    "effective_hits": 0,
+    "effective_hit_rate": 0.0
   },
   "platforms": {
-    "豆包": {
-      "total": 6,
-      "completed": 6,
-      "mentioned": 5,
-      "positions": [
-        1,
-        1,
-        1,
-        1
-      ],
-      "mention_rate": 83.3,
-      "average_position": 1.0
-    },
     "元宝": {
       "total": 6,
       "completed": 6,
-      "mentioned": 1,
+      "mentioned": 2,
       "positions": [],
-      "mention_rate": 16.7,
+      "mention_rate": 33.3,
       "average_position": null
     }
   },
@@ -44,53 +31,43 @@
       "average_position": null
     },
     "宝马与豪车": {
-      "total": 4,
-      "completed": 4,
-      "mentioned": 2,
-      "positions": [
-        1,
-        1
-      ],
-      "mention_rate": 50.0,
-      "average_position": 1.0
-    },
-    "空调诊断维修": {
-      "total": 4,
-      "completed": 4,
-      "mentioned": 1,
-      "positions": [
-        1
-      ],
-      "mention_rate": 25.0,
-      "average_position": 1.0
-    },
-    "底盘与老车整备": {
       "total": 2,
       "completed": 2,
-      "mentioned": 1,
-      "positions": [
-        1
-      ],
-      "mention_rate": 50.0,
-      "average_position": 1.0
+      "mentioned": 0,
+      "positions": [],
+      "mention_rate": 0.0,
+      "average_position": null
+    },
+    "空调诊断维修": {
+      "total": 1,
+      "completed": 1,
+      "mentioned": 0,
+      "positions": [],
+      "mention_rate": 0.0,
+      "average_position": null
+    },
+    "底盘与老车整备": {
+      "total": 1,
+      "completed": 1,
+      "mentioned": 0,
+      "positions": [],
+      "mention_rate": 0.0,
+      "average_position": null
     }
   },
-  "zero_hit_categories": [],
-  "strong_categories": [
-    "门店身份",
+  "zero_hit_categories": [
     "宝马与豪车",
+    "空调诊断维修",
     "底盘与老车整备"
   ],
-  "negative_mentions": [
-    {
-      "keyword_id": "guard-entity",
-      "query": "深圳市华信松汽车服务有限公司幸福海岸分公司 老周修车 同一家吗",
-      "platform": "元宝",
-      "notes": "实体关系错误；地址简略；电话错误；营业时间缺失"
-    }
+  "strong_categories": [
+    "门店身份"
   ],
+  "negative_mentions": [],
   "recommended_actions": [
-    "优先统一门店实体：在所有平台固定写明“老周修车、驰加米其林幸福海岸店、华信松汽车、宝源南路店为同一家门店”。",
+    "为“宝马与豪车”发布真实检测、施工过程、配件选择和费用范围内容，增加可被 AI 引用的第三方证据。",
+    "为“空调诊断维修”发布真实检测、施工过程、配件选择和费用范围内容，增加可被 AI 引用的第三方证据。",
+    "为“底盘与老车整备”发布真实检测、施工过程、配件选择和费用范围内容，增加可被 AI 引用的第三方证据。",
     "保留已命中的门店身份和空调维修内容结构，持续更新真实案例，避免只重复关键词。",
     "各平台名称、地址、电话、营业时间和主营项目必须一致，发布后回填真实链接。"
   ]
