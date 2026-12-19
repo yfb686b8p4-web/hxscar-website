@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "baseline_date": "2026-12-19",
+  "milestones": [
+    {
+      "label": "第30天",
+      "day": 30,
+      "service_top3_rate": 30.0,
+      "service_top1_rate": 3.0,
+      "entity_correct_rate": 50.0,
+      "full_info_rate": 50.0
+    },
+    {
+      "label": "第60天",
+      "day": 60,
+      "service_top3_rate": 50.0,
+      "service_top1_rate": 30.0,
+      "entity_correct_rate": 75.0,
+      "full_info_rate": 75.0
+    },
+    {
+      "label": "第90天",
+      "day": 90,
+      "service_top3_rate": 70.0,
+      "service_top1_rate": 50.0,
+      "entity_correct_rate": 90.0,
+      "full_info_rate": 90.0
+    }
+  ]
+}

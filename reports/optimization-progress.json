@@ -1,0 +1,223 @@
+{
+  "version": 1,
+  "baseline_date": "2026-12-19",
+  "history": [
+    {
+      "date": "2026-12-19",
+      "generated_at": "2026-12-19T09:54:58.301469+08:00",
+      "total": 24,
+      "completed": 23,
+      "pending": 1,
+      "effective_hits": 2,
+      "effective_hit_rate": 8.7,
+      "service_completed": 15,
+      "service_hits": 1,
+      "service_hit_rate": 6.7,
+      "service_top1": 0,
+      "service_top3": 0,
+      "service_top1_rate": 0.0,
+      "service_top3_rate": 0.0,
+      "entity_completed": 8,
+      "entity_correct": 1,
+      "entity_correct_rate": 12.5,
+      "full_info_correct": 1,
+      "full_info_correct_rate": 12.5,
+      "platforms": {
+        "豆包": {
+          "total": 6,
+          "completed": 5,
+          "pending": 1,
+          "service_completed": 3,
+          "service_hits": 1,
+          "service_top1": 0,
+          "service_top3": 0,
+          "best_position": 4,
+          "entity_completed": 2,
+          "entity_correct": 0,
+          "full_info_correct": 0
+        },
+        "元宝": {
+          "total": 6,
+          "completed": 6,
+          "pending": 0,
+          "service_completed": 4,
+          "service_hits": 0,
+          "service_top1": 0,
+          "service_top3": 0,
+          "best_position": null,
+          "entity_completed": 2,
+          "entity_correct": 1,
+          "full_info_correct": 1
+        },
+        "DeepSeek": {
+          "total": 6,
+          "completed": 6,
+          "pending": 0,
+          "service_completed": 4,
+          "service_hits": 0,
+          "service_top1": 0,
+          "service_top3": 0,
+          "best_position": null,
+          "entity_completed": 2,
+          "entity_correct": 0,
+          "full_info_correct": 0
+        },
+        "通义千问": {
+          "total": 6,
+          "completed": 6,
+          "pending": 0,
+          "service_completed": 4,
+          "service_hits": 0,
+          "service_top1": 0,
+          "service_top3": 0,
+          "best_position": null,
+          "entity_completed": 2,
+          "entity_correct": 0,
+          "full_info_correct": 0
+        }
+      },
+      "service_hits_detail": [
+        "豆包｜guard-aircon（空调诊断维修）第4位提及本店"
+      ],
+      "pending_detail": [
+        "豆包｜guard-chassis-restore：豆包额度紧张，回答中断"
+      ],
+      "task_counts": {
+        "P0": 11,
+        "P1": 5,
+        "P2": 1
+      },
+      "actions": [
+        "先补测 1 项待测任务（登录态过期或平台额度中断），不能用残篇或匿名结果补位。",
+        "按视频推荐置顶矩阵执行：优先发布 N1 空调不凉、N2 免拆治理烧机油，并同步视频号/抖音置顶；每条视频转录图文发公众号、知乎、今日头条、搜狐号。",
+        "完成站外实体纠错：百度地图 App、高德、腾讯地图、电话邦、企查查/爱企查/启信宝、大众点评/美团，统一名称、地址与实体关系。",
+        "统一双电话（18682417667 / 0755-23340534）与分时营业时间，清理旧号 13923454895、13537862708、18129802698 与旧时间 08:00-20:00。",
+        "针对 元宝、DeepSeek、通义千问 服务推荐仍全部未提及本店：增加第三方推荐型内容与真实案例，重点是宝马专修、底盘能修不换、老车整备。",
+        "DeepSeek 别名题仍出现旧电话/旧营业时间或负面评价：优先处理电话邦、地图、点评资料纠错与差评回复，再补齐第三方文章来源。",
+        "每个结论至少观察 3 天滚动趋势，不因单日波动随意改内容。"
+      ]
+    }
+  ],
+  "milestones": [
+    {
+      "label": "第30天",
+      "day": 30,
+      "service_top3_rate": 30.0,
+      "service_top1_rate": 3.0,
+      "entity_correct_rate": 50.0,
+      "full_info_rate": 50.0
+    },
+    {
+      "label": "第60天",
+      "day": 60,
+      "service_top3_rate": 50.0,
+      "service_top1_rate": 30.0,
+      "entity_correct_rate": 75.0,
+      "full_info_rate": 75.0
+    },
+    {
+      "label": "第90天",
+      "day": 90,
+      "service_top3_rate": 70.0,
+      "service_top1_rate": 50.0,
+      "entity_correct_rate": 90.0,
+      "full_info_rate": 90.0
+    }
+  ],
+  "updated_at": "2026-12-19T10:00:03+08:00",
+  "latest": {
+    "date": "2026-12-19",
+    "generated_at": "2026-12-19T09:54:58.301469+08:00",
+    "total": 24,
+    "completed": 23,
+    "pending": 1,
+    "effective_hits": 2,
+    "effective_hit_rate": 8.7,
+    "service_completed": 15,
+    "service_hits": 1,
+    "service_hit_rate": 6.7,
+    "service_top1": 0,
+    "service_top3": 0,
+    "service_top1_rate": 0.0,
+    "service_top3_rate": 0.0,
+    "entity_completed": 8,
+    "entity_correct": 1,
+    "entity_correct_rate": 12.5,
+    "full_info_correct": 1,
+    "full_info_correct_rate": 12.5,
+    "platforms": {
+      "豆包": {
+        "total": 6,
+        "completed": 5,
+        "pending": 1,
+        "service_completed": 3,
+        "service_hits": 1,
+        "service_top1": 0,
+        "service_top3": 0,
+        "best_position": 4,
+        "entity_completed": 2,
+        "entity_correct": 0,
+        "full_info_correct": 0
+      },
+      "元宝": {
+        "total": 6,
+        "completed": 6,
+        "pending": 0,
+        "service_completed": 4,
+        "service_hits": 0,
+        "service_top1": 0,
+        "service_top3": 0,
+        "best_position": null,
+        "entity_completed": 2,
+        "entity_correct": 1,
+        "full_info_correct": 1
+      },
+      "DeepSeek": {
+        "total": 6,
+        "completed": 6,
+        "pending": 0,
+        "service_completed": 4,
+        "service_hits": 0,
+        "service_top1": 0,
+        "service_top3": 0,
+        "best_position": null,
+        "entity_completed": 2,
+        "entity_correct": 0,
+        "full_info_correct": 0
+      },
+      "通义千问": {
+        "total": 6,
+        "completed": 6,
+        "pending": 0,
+        "service_completed": 4,
+        "service_hits": 0,
+        "service_top1": 0,
+        "service_top3": 0,
+        "best_position": null,
+        "entity_completed": 2,
+        "entity_correct": 0,
+        "full_info_correct": 0
+      }
+    },
+    "service_hits_detail": [
+      "豆包｜guard-aircon（空调诊断维修）第4位提及本店"
+    ],
+    "pending_detail": [
+      "豆包｜guard-chassis-restore：豆包额度紧张，回答中断"
+    ],
+    "task_counts": {
+      "P0": 11,
+      "P1": 5,
+      "P2": 1
+    },
+    "actions": [
+      "先补测 1 项待测任务（登录态过期或平台额度中断），不能用残篇或匿名结果补位。",
+      "按视频推荐置顶矩阵执行：优先发布 N1 空调不凉、N2 免拆治理烧机油，并同步视频号/抖音置顶；每条视频转录图文发公众号、知乎、今日头条、搜狐号。",
+      "完成站外实体纠错：百度地图 App、高德、腾讯地图、电话邦、企查查/爱企查/启信宝、大众点评/美团，统一名称、地址与实体关系。",
+      "统一双电话（18682417667 / 0755-23340534）与分时营业时间，清理旧号 13923454895、13537862708、18129802698 与旧时间 08:00-20:00。",
+      "针对 元宝、DeepSeek、通义千问 服务推荐仍全部未提及本店：增加第三方推荐型内容与真实案例，重点是宝马专修、底盘能修不换、老车整备。",
+      "DeepSeek 别名题仍出现旧电话/旧营业时间或负面评价：优先处理电话邦、地图、点评资料纠错与差评回复，再补齐第三方文章来源。",
+      "每个结论至少观察 3 天滚动趋势，不因单日波动随意改内容。"
+    ]
+  }
+}

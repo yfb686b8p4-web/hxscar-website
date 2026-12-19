@@ -95,12 +95,16 @@ python3 scripts/daily_control.py --finalize "reports/daily/${DATE_NOW}-results.c
 log "更新 7 日趋势"
 python3 scripts/ai_search_trend.py --days 7 >/dev/null || log "趋势生成失败，保留上次结果"
 
+log "更新优化进度看板"
+python3 scripts/update_progress_report.py --date "$DATE_NOW" || log "进度看板更新失败，保留上次结果"
+
 log "复核腾讯地图标准 POI 公开索引"
 node scripts/tencent_map_probe.mjs || log "腾讯地图复核失败，保留上次结果"
 
 git add reports/ai-probes 2>/dev/null || true
 git add reports/daily
 git add reports/ai-search-trend.json reports/ai-search-trend.md 2>/dev/null || true
+git add reports/optimization-progress.json reports/optimization-progress.md 2>/dev/null || true
 for file in reports/tencent-map-index-*.json reports/recheck-*-tencent-map.md; do
   [ -e "$file" ] && git add "$file"
 done
