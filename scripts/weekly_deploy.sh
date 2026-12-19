@@ -19,6 +19,43 @@ fail() {
   exit 1
 }
 
+# 读取系统代理：优先 SOCKS5，其次 HTTPS，再次 HTTP。
+system_proxy() {
+  scutil --proxy 2>/dev/null | awk '
+    /SOCKSEnable : 1/ { socks_on = 1 }
+    /SOCKSProxy :/ { socks_host = $3 }
+    /SOCKSPort :/ { socks_port = $3 }
+    /HTTPSEnable : 1/ { https_on = 1 }
+    /HTTPSProxy :/ { https_host = $3 }
+    /HTTPSPort :/ { https_port = $3 }
+    /HTTPEnable : 1/ { http_on = 1 }
+    /HTTPProxy :/ { http_host = $3 }
+    /HTTPPort :/ { http_port = $3 }
+    END {
+      if (socks_on && socks_host != "" && socks_port != "")
+        printf "socks5h://%s:%s\n", socks_host, socks_port
+      else if (https_on && https_host != "" && https_port != "")
+        printf "http://%s:%s\n", https_host, https_port
+      else if (http_on && http_host != "" && http_port != "")
+        printf "http://%s:%s\n", http_host, http_port
+    }'
+}
+
+# 依次探测可用代理，避免写死端口失效后自动部署卡住。
+detect_git_proxy() {
+  local candidates=("socks5h://127.0.0.1:7898" "http://127.0.0.1:7897" "http://127.0.0.1:7898")
+  [ -n "${HXSCAR_GIT_PROXY:-}" ] && candidates=("$HXSCAR_GIT_PROXY" "${candidates[@]}")
+  [ -n "$1" ] && candidates=("$1" "${candidates[@]}")
+  local candidate
+  for candidate in "${candidates[@]}"; do
+    if curl -sS --max-time 5 --proxy "$candidate" -o /dev/null https://github.com >/dev/null 2>&1; then
+      printf '%s\n' "$candidate"
+      return 0
+    fi
+  done
+  return 1
+}
+
 remote_name=web
 if ! git remote get-url "$remote_name" >/dev/null 2>&1; then
   remote_name=origin
@@ -28,8 +65,21 @@ if [ -n "$(git status --porcelain)" ]; then
   fail "部署副本存在未提交改动，请先人工核对，本次不生成也不推送。"
 fi
 
+git_proxy="$(detect_git_proxy "$(system_proxy)" || true)"
+
 log "同步 ${remote_name}/main，确认部署副本没有落后或分叉。"
-git fetch "$remote_name" main --prune
+fetch_args=(fetch "$remote_name" main --prune)
+if [ -n "$git_proxy" ]; then
+  if ! git -c http.proxy="$git_proxy" -c http.version=HTTP/1.1 \
+    -c http.lowSpeedLimit=1 -c http.lowSpeedTime=30 "${fetch_args[@]}"; then
+    log "代理（$git_proxy）同步失败，改用直连重试。"
+    git -c http.version=HTTP/1.1 -c http.lowSpeedLimit=1 -c http.lowSpeedTime=30 \
+      "${fetch_args[@]}"
+  fi
+else
+  git -c http.version=HTTP/1.1 -c http.lowSpeedLimit=1 -c http.lowSpeedTime=30 \
+    "${fetch_args[@]}"
+fi
 remote_head="$(git rev-parse FETCH_HEAD)"
 local_head="$(git rev-parse HEAD)"
 
@@ -84,44 +134,6 @@ submit_indexes() {
     || log "Profile IndexNow 提交失败，等待下次部署重试。"
 }
 
-# 读取系统代理：优先 SOCKS5，其次 HTTPS，再次 HTTP。
-system_proxy() {
-  scutil --proxy 2>/dev/null | awk '
-    /SOCKSEnable : 1/ { socks_on = 1 }
-    /SOCKSProxy :/ { socks_host = $3 }
-    /SOCKSPort :/ { socks_port = $3 }
-    /HTTPSEnable : 1/ { https_on = 1 }
-    /HTTPSProxy :/ { https_host = $3 }
-    /HTTPSPort :/ { https_port = $3 }
-    /HTTPEnable : 1/ { http_on = 1 }
-    /HTTPProxy :/ { http_host = $3 }
-    /HTTPPort :/ { http_port = $3 }
-    END {
-      if (socks_on && socks_host != "" && socks_port != "")
-        printf "socks5h://%s:%s\n", socks_host, socks_port
-      else if (https_on && https_host != "" && https_port != "")
-        printf "http://%s:%s\n", https_host, https_port
-      else if (http_on && http_host != "" && http_port != "")
-        printf "http://%s:%s\n", http_host, http_port
-    }'
-}
-
-# 依次探测可用代理，避免写死端口失效后自动部署卡住。
-detect_git_proxy() {
-  local candidates=("socks5h://127.0.0.1:7898" "http://127.0.0.1:7897" "http://127.0.0.1:7898")
-  [ -n "${HXSCAR_GIT_PROXY:-}" ] && candidates=("$HXSCAR_GIT_PROXY" "${candidates[@]}")
-  [ -n "$1" ] && candidates=("$1" "${candidates[@]}")
-  local candidate
-  for candidate in "${candidates[@]}"; do
-    if curl -sS --max-time 5 --proxy "$candidate" -o /dev/null https://github.com >/dev/null 2>&1; then
-      printf '%s\n' "$candidate"
-      return 0
-    fi
-  done
-  return 1
-}
-
-git_proxy="$(detect_git_proxy "$(system_proxy)" || true)"
 if [ -n "$git_proxy" ]; then
   if git -c http.proxy="$git_proxy" \
     -c http.version=HTTP/1.1 -c http.lowSpeedLimit=1 -c http.lowSpeedTime=30 \
