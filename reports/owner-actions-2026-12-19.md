@@ -1,21 +1,27 @@
-# 2026-12-19 恢复记录与人工待办
+# 2026-12-19 自动化恢复记录与人工待办
 
-## 本次已恢复
+## 已完成自动化
 
-- 部署副本与远端 main 的分叉已合并，`weekly_deploy.sh` 不再因分叉拒绝更新。
-- 补做第 51 周内容更新并推送上线，IndexNow 主站 74 个 URL、Profile 11 个 URL 均提交成功。
-- 修复部署脚本：自动探测系统代理（当前为 `socks5h://127.0.0.1:7898`），`git fetch` 与 `git push` 均走可用通道并带低速超时。
-- `com.hxscar.weekly-deploy` 计划任务原先处于 disabled 状态，已重新启用并加载，下一次自动运行时间为 2026-12-21 08:00（北京时间）。
-- 用系统调度器真实触发验证一次，退出码 0；线上页面检查 49/49 通过，仓库测试 122 项通过。
-- 已生成 `reports/daily/2026-12-19-plan.json` 与 `reports/daily/2026-12-19-results.csv`（待填写）。
+- **每周自动部署**：部署副本与远端 main 的分叉已合并；`weekly_deploy.sh` 自动探测系统代理（当前 `socks5h://127.0.0.1:7898`），`git fetch` 与 `git push` 均走可用通道并带低速超时。`com.hxscar.weekly-deploy` 已从 disabled 恢复为 enabled，每周一 08:00 自动运行。
+- **第 51 周内容**：已补更并推送上线，主站 IndexNow 74 个 URL、Profile 11 个 URL 提交成功；线上页面检查 49/49 通过。
+- **每日 AI 搜索复测流水线**：新增 `scripts/daily_ai_probe_pipeline.sh`，串联“生成计划 → 元宝/豆包探测 → 自动分类 → 日报 → 7 日趋势 → 腾讯地图复核 → 提交推送”。
+- **自动分类器**：新增 `scripts/probe_result_importer.py`，按回答正文自动判定提及、实体关系、标准地址、双电话与分时营业时间。用 2026-11-04 至 11-10 人工标注回放：提及 51/51、实体关系 12/12、地址/电话/时间各 12/12，全部一致。
+- **每日计划任务**：`com.hxscar.daily-ai-probe` 已加载并启用，每天 09:00 自动运行；日志在 `~/Library/Logs/hxscar-daily-probe.log` 与 `.error.log`。
+- **腾讯地图自动复核**：新增 `scripts/tencent_map_probe.mjs`，自动启动和关闭独立无头 Chrome（端口 9224），查询 7 个关键词并生成 JSON 证据与 `reports/recheck-YYYY-MM-DD-tencent-map.md`。
+- **今日结果**：已生成 `reports/daily/2026-12-19.md`，因无登录态 12 项如实记为待补测；腾讯地图复核对照词有结果，公司全称、华信松汽车、老周修车、手机号、固话均无结果；地址词“幸福海岸花园7栋104-105铺”出现 1 条地图匹配，但结果页未展示可核对的门店名称、地址、电话与营业时间，不能认定标准 POI 已收录，状态维持 `review`。
+- 仓库测试 131 项全部通过。
 
-## 仍需人工处理
+## 唯一仍需人工的步骤
 
-1. 今日豆包 / 元宝 12 项实测：专用登录态 Chrome（CDP 端口 9223，配置目录 `~/.codex-browser-hb`）当前未运行且配置目录已不存在，无法自动探测。
-   - 启动专用实例并登录豆包、元宝后，依次运行：
-     `node scripts/check_ai_login.mjs`
-     `node scripts/ai_search_probe.mjs --platform yuanbao`
-     `node scripts/ai_search_probe.mjs --platform doubao`
-     `python3 scripts/daily_control.py --finalize reports/daily/2026-12-19-results.csv`
-2. 2026-11-11 至 2026-12-18 共 38 个自然日没有复测记录。AI 回答无法事后补测，空白如实保留，不补造数据。
-3. 站外权威资料 16 项待办未完成（P0 11 项、P1 4 项、P2 1 项），其中 13 项需人工在平台确认，重点仍是腾讯地图、百度地图、高德地图的门店实体关系、地址、双电话与分时营业时间。
+1. 启动专用复测浏览器：
+   `bash scripts/open_probe_browser.sh`
+2. 在弹出的专用 Chrome 窗口（配置目录 `~/.codex-browser-hb`）分别登录豆包和元宝，然后用下面的命令确认：
+   `node scripts/check_ai_login.mjs`
+3. 登录成功后，当天补测与后续每日 09:00 都会自动完成，无需再手动填表。若想立即补跑今天：
+   `bash scripts/daily_ai_probe_pipeline.sh`
+4. 登录态过期时，每日流水线会如实把结果记为待补测，日志提示重新登录，不会用匿名会话冒充。
+
+## 仍需人工处理的业务事项
+
+- 2026-11-11 至 2026-12-18 共 38 个自然日没有复测记录；AI 回答无法事后补测，空白如实保留，不补造数据。
+- 站外权威资料 16 项待办未完成（P0 11 项、P1 4 项、P2 1 项），其中 13 项需人工在平台确认，重点仍是腾讯地图、百度地图、高德地图的门店实体关系、地址、双电话与分时营业时间。

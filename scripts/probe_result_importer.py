@@ -95,7 +95,7 @@ def classify_relation(answer):
     """判定门店身份关系：wrong / correct / partial。"""
     conclusion = re.search(r"结论[:：]\s*([^\n]{0,120})", answer)
     if conclusion:
-        lead = conclusion.group(1)
+        lead = re.split(r"[。\n]", conclusion.group(1))[0]
         if (
             re.search(r"很可能.{0,8}同一|可能是同一|大概率.{0,6}同一|名称对不上", lead)
             and not re.search(r"不是同一家|两家不同|不同的店", lead)
@@ -122,7 +122,8 @@ def judge_fields(category, answer, complete):
         }
 
     if "门店身份" in category:
-        mentioned = bool(SHOP_ALIAS.search(answer)) or len(answer) >= 120
+        refusal = re.match(r"^(抱歉|对不起|很抱歉|无法|我无法)", answer) and len(answer) < 60
+        mentioned = len(answer) >= 12 and not refusal
         if not mentioned:
             return {
                 "mentioned": "False",

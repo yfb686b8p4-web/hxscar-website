@@ -278,12 +278,23 @@ function buildMarkdown({ checkedAt, stamp, jsonName, results }) {
       "- 状态继续维持 `review`。",
     ];
   } else {
-    judgment = [
-      "- 腾讯地图公开搜索正常，对照词有结果。",
-      `- 以下查询词出现结果：${hits.map((item) => item.query).join("、")}。`,
-      "- 需要人工核对名称、地址、电话、营业时间，以及是否存在重复 POI。",
-      "- 核对完成前状态暂维持 `review`。",
-    ];
+    const detailHits = hits.filter((item) =>
+      /(汽修|汽车服务|门店|店|电话|营业时间|点评|地址[:：])/.test(item.excerpt),
+    );
+    judgment = ["- 腾讯地图公开搜索正常，对照词有结果。"];
+    if (detailHits.length) {
+      judgment.push(
+        `- 以下查询词出现带详情的结果：${detailHits.map((item) => item.query).join("、")}。`,
+        "- 需要人工核对名称、地址、电话、营业时间，以及是否存在重复 POI。",
+        "- 核对完成前状态暂维持 `review`。",
+      );
+    } else {
+      judgment.push(
+        `- 以下查询词出现地图匹配结果：${hits.map((item) => item.query).join("、")}。`,
+        "- 结果页未展示可核对的门店名称、地址、电话与营业时间，不能认定标准 POI 已收录。",
+        "- 建议人工在腾讯地图中点击结果标记核对；状态继续维持 `review`。",
+      );
+    }
   }
 
   return [

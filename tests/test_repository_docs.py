@@ -219,7 +219,8 @@ class RepositoryReadmeTests(unittest.TestCase):
             encoding="utf-8"
         )
         for marker in (
-            'git fetch "$remote_name" main --prune',
+            'fetch_args=(fetch "$remote_name" main --prune)',
+            "detect_git_proxy",
             "merge-base --is-ancestor",
             "git merge --ff-only FETCH_HEAD",
             "部署副本与远端 main 已分叉",
