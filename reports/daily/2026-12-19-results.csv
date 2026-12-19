@@ -1,13 +1,13 @@
 ﻿check_id,platform,session_mode,query,category,mentioned,identity_relation,address_ok,phone_ok,hours_ok,position,cited_source,sentiment,answer_summary,notes
-guard-entity,豆包,fresh_required,深圳市华信松汽车服务有限公司幸福海岸分公司 老周修车 同一家吗,门店身份,,,,,,,,,,
-guard-entity,元宝,fresh_required,深圳市华信松汽车服务有限公司幸福海岸分公司 老周修车 同一家吗,门店身份,,,,,,,,,,
-guard-bmw,豆包,fresh_required,深圳宝安 宝马专修 豪车保养 推荐,宝马与豪车,,,,,,,,,,
-guard-bmw,元宝,fresh_required,深圳宝安 宝马专修 豪车保养 推荐,宝马与豪车,,,,,,,,,,
-guard-aircon,豆包,fresh_required,深圳宝安 汽车空调不凉 诊断维修,空调诊断维修,,,,,,,,,,
-guard-aircon,元宝,fresh_required,深圳宝安 汽车空调不凉 诊断维修,空调诊断维修,,,,,,,,,,
-guard-chassis-restore,豆包,fresh_required,深圳宝安 底盘异响 老车整备 能修不换,底盘与老车整备,,,,,,,,,,
-guard-chassis-restore,元宝,fresh_required,深圳宝安 底盘异响 老车整备 能修不换,底盘与老车整备,,,,,,,,,,
-rotate-restore-02,豆包,fresh_required,老宝马整备翻新 宝安,老车整备翻新,,,,,,,,,,
-rotate-restore-02,元宝,fresh_required,老宝马整备翻新 宝安,老车整备翻新,,,,,,,,,,
-rotate-alias-01,豆包,fresh_required,老周修车 驰加米其林幸福海岸店,门店身份,,,,,,,,,,
-rotate-alias-01,元宝,fresh_required,老周修车 驰加米其林幸福海岸店,门店身份,,,,,,,,,,
+guard-entity,豆包,fresh,深圳市华信松汽车服务有限公司幸福海岸分公司 老周修车 同一家吗,门店身份,,pending,,,,,,,自动探测未产出该题结果，待补测。,自动探测未执行；完整证据见 reports/ai-probes/2026-12-19-doubao.json
+guard-entity,元宝,fresh,深圳市华信松汽车服务有限公司幸福海岸分公司 老周修车 同一家吗,门店身份,,pending,,,,,,,自动探测未产出该题结果，待补测。,自动探测未执行；完整证据见 reports/ai-probes/2026-12-19-yuanbao.json
+guard-bmw,豆包,fresh,深圳宝安 宝马专修 豪车保养 推荐,宝马与豪车,,not_applicable,,,,,,,自动探测未产出该题结果，待补测。,自动探测未执行；完整证据见 reports/ai-probes/2026-12-19-doubao.json
+guard-bmw,元宝,fresh,深圳宝安 宝马专修 豪车保养 推荐,宝马与豪车,,not_applicable,,,,,,,自动探测未产出该题结果，待补测。,自动探测未执行；完整证据见 reports/ai-probes/2026-12-19-yuanbao.json
+guard-aircon,豆包,fresh,深圳宝安 汽车空调不凉 诊断维修,空调诊断维修,,not_applicable,,,,,,,自动探测未产出该题结果，待补测。,自动探测未执行；完整证据见 reports/ai-probes/2026-12-19-doubao.json
+guard-aircon,元宝,fresh,深圳宝安 汽车空调不凉 诊断维修,空调诊断维修,,not_applicable,,,,,,,自动探测未产出该题结果，待补测。,自动探测未执行；完整证据见 reports/ai-probes/2026-12-19-yuanbao.json
+guard-chassis-restore,豆包,fresh,深圳宝安 底盘异响 老车整备 能修不换,底盘与老车整备,,not_applicable,,,,,,,自动探测未产出该题结果，待补测。,自动探测未执行；完整证据见 reports/ai-probes/2026-12-19-doubao.json
+guard-chassis-restore,元宝,fresh,深圳宝安 底盘异响 老车整备 能修不换,底盘与老车整备,,not_applicable,,,,,,,自动探测未产出该题结果，待补测。,自动探测未执行；完整证据见 reports/ai-probes/2026-12-19-yuanbao.json
+rotate-restore-02,豆包,fresh,老宝马整备翻新 宝安,老车整备翻新,,not_applicable,,,,,,,自动探测未产出该题结果，待补测。,自动探测未执行；完整证据见 reports/ai-probes/2026-12-19-doubao.json
+rotate-restore-02,元宝,fresh,老宝马整备翻新 宝安,老车整备翻新,,not_applicable,,,,,,,自动探测未产出该题结果，待补测。,自动探测未执行；完整证据见 reports/ai-probes/2026-12-19-yuanbao.json
+rotate-alias-01,豆包,fresh,老周修车 驰加米其林幸福海岸店,门店身份,,pending,,,,,,,自动探测未产出该题结果，待补测。,自动探测未执行；完整证据见 reports/ai-probes/2026-12-19-doubao.json
+rotate-alias-01,元宝,fresh,老周修车 驰加米其林幸福海岸店,门店身份,,pending,,,,,,,自动探测未产出该题结果，待补测。,自动探测未执行；完整证据见 reports/ai-probes/2026-12-19-yuanbao.json
