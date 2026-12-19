@@ -8,26 +8,11 @@
       "元宝"
     ],
     "sources": [
-      "元宝网页实测"
+      "平台检索引用"
     ],
     "check_ids": [
-      "guard-entity"
-    ],
-    "requires_confirmation": true
-  },
-  {
-    "id": "identity-fields-地址-电话-营业时间",
-    "priority": "P0",
-    "action": "修正门店地址、电话、营业时间，并核验引用来源。",
-    "category": "门店身份",
-    "platforms": [
-      "豆包"
-    ],
-    "sources": [
-      "4篇资料"
-    ],
-    "check_ids": [
-      "guard-entity"
+      "guard-entity",
+      "rotate-alias-03"
     ],
     "requires_confirmation": true
   },
@@ -48,7 +33,7 @@
   {
     "id": "platform-baidu-map",
     "priority": "P0",
-    "action": "认领并完善门店信息，增加服务标签和真实照片",
+    "action": "2026-11-07复核：百度地图账号已登录，商户中心可管理现有POI“驰加(米其林零售|宝安区宝源南路店)”，地址为宝安区新安街道海裕社区N15区幸福海岸花园7栋104、105，地址正确。公开页营业时间仍显示08:00-20:00，与标准分时营业时间不一致。平台提示必须使用百度地图App修改名称、电话和营业时间，网页端不能编辑；不得新建重复POI。",
     "category": "站外权威资料",
     "platforms": [
       "百度地图"
@@ -90,7 +75,7 @@
   {
     "id": "platform-douyin",
     "priority": "P0",
-    "action": "2026-11-01 05:46复核豆包12篇引用来源：7条抖音视频被直接引用，是豆包确认实体关系的主要站外证据之一。已在W44任务中加入这7条视频链接、统一置顶评论和标准事实尾注，并新增强调“同一家门店”的实体说明视频0。需账号本人短信验证后，优先为已引用视频补评论/文案，再发布实体说明视频。主页简介仍未完整展示标准地址、双电话和营业时间。",
+    "action": "2026-11-07复核：专用Chrome已登录本店账号；豆包引用的7条视频中6条确认属于本店，1条属于其他同名账号并已从本店证据排除。6条本店视频均已发布统一事实评论，评论以“深圳华信松老周修车（作者）”显示。网页端仅支持删除评论，不支持置顶，置顶需通过抖音App完成；主页简介仍缺少完整标准地址、双电话和营业时间，也需在App修改。",
     "category": "站外权威资料",
     "platforms": [
       "抖音生活服务"
@@ -132,7 +117,7 @@
   {
     "id": "platform-tencent-map",
     "priority": "P0",
-    "action": "2026-11-03复核：腾讯地图商户后台回执显示双电话于11:05:37审核通过，11:24:07信息处理完毕；店铺“驰加汽车服务中心（宝源南路店）”显示正常营业。公开搜索已不再返回旧POI和旧资料，但标准POI尚未建立公开索引，7组门店关键词仍为0结果，对照查询正常返回36条。当前处于审核通过、等待公开索引阶段。",
+    "action": "2026-11-04 10:25复核：对照词“深圳宝安体育场”正常返回36条；法定名称、华信松汽车、老周修车、幸福海岸花园7栋104-105铺、18682417667、0755-23340534等6组门店查询仍全部为0结果。地图公开搜索正常，标准POI仍未进入公开索引，状态维持review。",
     "category": "站外权威资料",
     "platforms": [
       "腾讯地图"
@@ -194,10 +179,11 @@
       "元宝"
     ],
     "sources": [
-      "元宝网页实测"
+      "平台检索引用"
     ],
     "check_ids": [
-      "guard-bmw"
+      "guard-bmw",
+      "rotate-bmw-05"
     ],
     "requires_confirmation": false
   },
@@ -210,26 +196,10 @@
       "元宝"
     ],
     "sources": [
-      "元宝网页实测"
+      "平台检索引用"
     ],
     "check_ids": [
       "guard-chassis-restore"
-    ],
-    "requires_confirmation": false
-  },
-  {
-    "id": "service-底盘异响诊断",
-    "priority": "P1",
-    "action": "补充“底盘异响诊断”真实案例和可引用内容，使本店进入推荐候选。",
-    "category": "底盘异响诊断",
-    "platforms": [
-      "元宝"
-    ],
-    "sources": [
-      "元宝网页实测"
-    ],
-    "check_ids": [
-      "rotate-chassis-04"
     ],
     "requires_confirmation": false
   },
@@ -242,26 +212,10 @@
       "元宝"
     ],
     "sources": [
-      "元宝网页实测"
+      "平台检索引用"
     ],
     "check_ids": [
       "guard-aircon"
-    ],
-    "requires_confirmation": false
-  },
-  {
-    "id": "service-老车整备翻新",
-    "priority": "P1",
-    "action": "补充“老车整备翻新”真实案例和可引用内容，使本店进入推荐候选。",
-    "category": "老车整备翻新",
-    "platforms": [
-      "元宝"
-    ],
-    "sources": [
-      "元宝网页实测"
-    ],
-    "check_ids": [
-      "rotate-restore-05"
     ],
     "requires_confirmation": false
   },
