@@ -80,14 +80,11 @@ python3 scripts/daily_control.py --prepare --date "$DATE_NOW" >/dev/null || {
 
 if curl -sS --max-time 3 "$CDP_BASE/json/version" >/dev/null 2>&1; then
   log "检测到专用 Chrome（${CDP_BASE}），开始登录态检查"
-  if node scripts/check_ai_login.mjs; then
-    log "开始元宝实测"
-    node scripts/ai_search_probe.mjs --platform yuanbao || log "元宝探测未完全成功，继续汇总已有结果"
-    log "开始豆包实测"
-    node scripts/ai_search_probe.mjs --platform doubao || log "豆包探测未完全成功，继续汇总已有结果"
-  else
-    log "登录态检查未通过，跳过今日 AI 实测；请人工在专用 Chrome 重新登录"
-  fi
+  node scripts/check_ai_login.mjs || log "登录态检查未全部通过，仍将分别尝试两个平台，未登录平台会记为待补测"
+  log "开始元宝实测"
+  node scripts/ai_search_probe.mjs --platform yuanbao || log "元宝探测未完全成功，继续汇总已有结果"
+  log "开始豆包实测"
+  node scripts/ai_search_probe.mjs --platform doubao || log "豆包探测未完全成功，继续汇总已有结果"
 else
   log "专用登录 Chrome（CDP 9223）未运行，跳过今日 AI 实测"
   log "恢复方式：运行 scripts/open_probe_browser.sh 并在专用窗口登录豆包、元宝"
