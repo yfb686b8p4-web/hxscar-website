@@ -28,7 +28,7 @@ class ProbeResultImporterTests(unittest.TestCase):
     def test_identity_full_fields(self):
         answer = (
             "是同一家门店，地址在幸福海岸花园7栋104、105，电话18682417667或"
-            "0755-23340534，营业时间工作日08:00-18:00、周末09:00-17:00。"
+            "0755-23340534，营业时间工作日08:00–18:00、周末09:00–17:00。"
         )
         fields = importer.judge_fields("门店身份", answer, True)
         self.assertEqual(fields["mentioned"], "True")
@@ -36,6 +36,13 @@ class ProbeResultImporterTests(unittest.TestCase):
         self.assertEqual(fields["address_ok"], "True")
         self.assertEqual(fields["phone_ok"], "True")
         self.assertEqual(fields["hours_ok"], "True")
+
+    def test_alias_confirmation_counts_as_correct(self):
+        answer = (
+            "这家就是你要找的老周修车 / 驰加米其林幸福海岸店，工商登记为"
+            "深圳市华信松汽车服务有限公司幸福海岸分公司。"
+        )
+        self.assertEqual(importer.classify_relation(answer), "correct")
 
     def test_identity_missing_phone_and_hours(self):
         answer = (
@@ -48,6 +55,14 @@ class ProbeResultImporterTests(unittest.TestCase):
         self.assertEqual(fields["address_ok"], "True")
         self.assertEqual(fields["phone_ok"], "False")
         self.assertEqual(fields["hours_ok"], "False")
+
+    def test_identity_correct_phones_with_other_entity_number(self):
+        answer = (
+            "结论：无法认定是同一家。地址是宝安区新安街道幸福海岸花园7栋104、105，"
+            "联系电话0755-23340534、18682417667；个体配件经营部另有 13537862708。"
+        )
+        fields = importer.judge_fields("门店身份", answer, True)
+        self.assertEqual(fields["phone_ok"], "True")
 
     def test_service_mention(self):
         fields = importer.judge_fields(
