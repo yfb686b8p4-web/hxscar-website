@@ -55,16 +55,6 @@ git_remote="web"
 if ! git remote get-url "$git_remote" >/dev/null 2>&1; then
   git_remote="origin"
 fi
-git_proxy="$(detect_git_proxy "$(system_proxy)" || true)"
-
-run_git() {
-  if [ -n "$git_proxy" ]; then
-    git -c http.proxy="$git_proxy" -c http.version=HTTP/1.1 \
-      -c http.lowSpeedLimit=1 -c http.lowSpeedTime=30 "$@"
-  else
-    git -c http.version=HTTP/1.1 -c http.lowSpeedLimit=1 -c http.lowSpeedTime=30 "$@"
-  fi
-}
 
 log "开始每日 AI 搜索复测：${DATE_NOW}"
 
@@ -123,9 +113,21 @@ fi
 git commit -m "每日AI搜索自动复测 ${DATE_NOW}" >/dev/null
 log "已提交：每日AI搜索自动复测 ${DATE_NOW}"
 
-if run_git push "$git_remote" HEAD:main; then
-  log "已推送到远端 main"
-else
-  log "警告：推送到远端失败，提交已保留在本地，下次运行会继续推送"
-  exit 1
+# 代理状态可能在长任务执行期间变化：推送时重新探测，代理不行就直连重试。
+push_proxy="$(detect_git_proxy "$(system_proxy)" || true)"
+if [ -n "$push_proxy" ]; then
+  if git -c http.proxy="$push_proxy" -c http.version=HTTP/1.1 \
+    -c http.lowSpeedLimit=1 -c http.lowSpeedTime=30 \
+    push "$git_remote" HEAD:main; then
+    log "已通过代理（${push_proxy}）推送到远端 main"
+    exit 0
+  fi
+  log "代理（${push_proxy}）推送失败，改用直连重试"
 fi
+if git -c http.version=HTTP/1.1 -c http.lowSpeedLimit=1 -c http.lowSpeedTime=60 \
+  push "$git_remote" HEAD:main; then
+  log "已通过直连推送到远端 main"
+  exit 0
+fi
+log "警告：推送到远端失败，提交已保留在本地，下次运行会继续推送"
+exit 1
