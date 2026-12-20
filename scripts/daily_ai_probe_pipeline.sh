@@ -65,6 +65,7 @@ if ! mkdir "$LOCK_DIR" 2>/dev/null; then
     log "已有每日复测实例在运行（PID ${old_pid}），本次跳过，避免重复探测。"
     exit 0
   fi
+  rm -f "$LOCK_DIR/pid" 2>/dev/null || true
   rmdir "$LOCK_DIR" 2>/dev/null || true
   if ! mkdir "$LOCK_DIR" 2>/dev/null; then
     log "无法获取运行锁，本次跳过。"
@@ -72,7 +73,7 @@ if ! mkdir "$LOCK_DIR" 2>/dev/null; then
   fi
 fi
 echo "$$" > "$LOCK_DIR/pid"
-trap 'rmdir "$LOCK_DIR/pid" 2>/dev/null || true; rmdir "$LOCK_DIR" 2>/dev/null || true' EXIT
+trap 'rm -f "$LOCK_DIR/pid" 2>/dev/null || true; rmdir "$LOCK_DIR" 2>/dev/null || true' EXIT
 
 if [ -f "reports/daily/${DATE_NOW}.json" ] && [ "${HXSCAR_FORCE_DAILY:-0}" != "1" ]; then
   log "今日日报已生成（${DATE_NOW}.json），跳过重复探测；需要强制重跑请设置 HXSCAR_FORCE_DAILY=1。"

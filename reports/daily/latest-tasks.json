@@ -5,17 +5,13 @@
     "action": "统一门店实体证据：明确同一实体门店、同一地址、同一运营团队，并区分其他同名分店。",
     "category": "门店身份",
     "platforms": [
-      "DeepSeek",
-      "元宝",
-      "豆包",
-      "通义千问"
+      "元宝"
     ],
     "sources": [
       "平台检索引用"
     ],
     "check_ids": [
-      "guard-entity",
-      "rotate-alias-01"
+      "guard-entity"
     ],
     "requires_confirmation": true
   },
@@ -179,16 +175,14 @@
     "action": "补充“宝马与豪车”真实案例和可引用内容，使本店进入推荐候选。",
     "category": "宝马与豪车",
     "platforms": [
-      "DeepSeek",
-      "元宝",
-      "豆包",
-      "通义千问"
+      "元宝"
     ],
     "sources": [
       "平台检索引用"
     ],
     "check_ids": [
-      "guard-bmw"
+      "guard-bmw",
+      "rotate-bmw-03"
     ],
     "requires_confirmation": false
   },
@@ -198,52 +192,13 @@
     "action": "补充“底盘与老车整备”真实案例和可引用内容，使本店进入推荐候选。",
     "category": "底盘与老车整备",
     "platforms": [
-      "DeepSeek",
-      "元宝",
-      "通义千问"
+      "元宝"
     ],
     "sources": [
       "平台检索引用"
     ],
     "check_ids": [
       "guard-chassis-restore"
-    ],
-    "requires_confirmation": false
-  },
-  {
-    "id": "service-空调诊断维修",
-    "priority": "P1",
-    "action": "补充“空调诊断维修”真实案例和可引用内容，使本店进入推荐候选。",
-    "category": "空调诊断维修",
-    "platforms": [
-      "DeepSeek",
-      "元宝",
-      "通义千问"
-    ],
-    "sources": [
-      "平台检索引用"
-    ],
-    "check_ids": [
-      "guard-aircon"
-    ],
-    "requires_confirmation": false
-  },
-  {
-    "id": "service-老车整备翻新",
-    "priority": "P1",
-    "action": "补充“老车整备翻新”真实案例和可引用内容，使本店进入推荐候选。",
-    "category": "老车整备翻新",
-    "platforms": [
-      "DeepSeek",
-      "元宝",
-      "豆包",
-      "通义千问"
-    ],
-    "sources": [
-      "平台检索引用"
-    ],
-    "check_ids": [
-      "rotate-restore-02"
     ],
     "requires_confirmation": false
   },

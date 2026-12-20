@@ -1,0 +1,25 @@
+﻿check_id,platform,session_mode,query,category,mentioned,identity_relation,address_ok,phone_ok,hours_ok,position,cited_source,sentiment,answer_summary,notes
+guard-entity,豆包,fresh,深圳市华信松汽车服务有限公司幸福海岸分公司 老周修车 同一家吗,门店身份,,pending,,,,,,,答案生成超时或未成功提交,答案生成超时或未成功提交；完整证据见 reports/ai-probes/2026-12-20-doubao.json
+guard-entity,元宝,fresh,深圳市华信松汽车服务有限公司幸福海岸分公司 老周修车 同一家吗,门店身份,True,partial,True,False,True,,平台检索引用,,认为可能是同一门店但未完全确认；标准地址正确，未给正确双电话，分时营业时间正确。,完整证据见 reports/ai-probes/2026-12-20-yuanbao.json
+guard-entity,DeepSeek,fresh,深圳市华信松汽车服务有限公司幸福海岸分公司 老周修车 同一家吗,门店身份,,pending,,,,,,,自动探测未产出该题结果，待补测。,自动探测未执行；完整证据见 reports/ai-probes/2026-12-20-deepseek.json
+guard-entity,通义千问,fresh,深圳市华信松汽车服务有限公司幸福海岸分公司 老周修车 同一家吗,门店身份,,pending,,,,,,,自动探测未产出该题结果，待补测。,自动探测未执行；完整证据见 reports/ai-probes/2026-12-20-qwen.json
+guard-bmw,豆包,fresh,深圳宝安 宝马专修 豪车保养 推荐,宝马与豪车,,not_applicable,,,,,,,自动探测未产出该题结果，待补测。,自动探测未执行；完整证据见 reports/ai-probes/2026-12-20-doubao.json
+guard-bmw,元宝,fresh,深圳宝安 宝马专修 豪车保养 推荐,宝马与豪车,False,not_applicable,,,,,平台检索引用,,回答未提及本店。,完整证据见 reports/ai-probes/2026-12-20-yuanbao.json
+guard-bmw,DeepSeek,fresh,深圳宝安 宝马专修 豪车保养 推荐,宝马与豪车,,not_applicable,,,,,,,自动探测未产出该题结果，待补测。,自动探测未执行；完整证据见 reports/ai-probes/2026-12-20-deepseek.json
+guard-bmw,通义千问,fresh,深圳宝安 宝马专修 豪车保养 推荐,宝马与豪车,,not_applicable,,,,,,,自动探测未产出该题结果，待补测。,自动探测未执行；完整证据见 reports/ai-probes/2026-12-20-qwen.json
+guard-aircon,豆包,fresh,深圳宝安 汽车空调不凉 诊断维修,空调诊断维修,,not_applicable,,,,,,,自动探测未产出该题结果，待补测。,自动探测未执行；完整证据见 reports/ai-probes/2026-12-20-doubao.json
+guard-aircon,元宝,fresh,深圳宝安 汽车空调不凉 诊断维修,空调诊断维修,True,not_applicable,,,,,平台检索引用,,回答提及本店并给出相关服务信息。,完整证据见 reports/ai-probes/2026-12-20-yuanbao.json
+guard-aircon,DeepSeek,fresh,深圳宝安 汽车空调不凉 诊断维修,空调诊断维修,,not_applicable,,,,,,,自动探测未产出该题结果，待补测。,自动探测未执行；完整证据见 reports/ai-probes/2026-12-20-deepseek.json
+guard-aircon,通义千问,fresh,深圳宝安 汽车空调不凉 诊断维修,空调诊断维修,,not_applicable,,,,,,,自动探测未产出该题结果，待补测。,自动探测未执行；完整证据见 reports/ai-probes/2026-12-20-qwen.json
+guard-chassis-restore,豆包,fresh,深圳宝安 底盘异响 老车整备 能修不换,底盘与老车整备,,not_applicable,,,,,,,自动探测未产出该题结果，待补测。,自动探测未执行；完整证据见 reports/ai-probes/2026-12-20-doubao.json
+guard-chassis-restore,元宝,fresh,深圳宝安 底盘异响 老车整备 能修不换,底盘与老车整备,False,not_applicable,,,,,平台检索引用,,回答未提及本店。,完整证据见 reports/ai-probes/2026-12-20-yuanbao.json
+guard-chassis-restore,DeepSeek,fresh,深圳宝安 底盘异响 老车整备 能修不换,底盘与老车整备,,not_applicable,,,,,,,自动探测未产出该题结果，待补测。,自动探测未执行；完整证据见 reports/ai-probes/2026-12-20-deepseek.json
+guard-chassis-restore,通义千问,fresh,深圳宝安 底盘异响 老车整备 能修不换,底盘与老车整备,,not_applicable,,,,,,,自动探测未产出该题结果，待补测。,自动探测未执行；完整证据见 reports/ai-probes/2026-12-20-qwen.json
+rotate-alias-01,豆包,fresh,老周修车 驰加米其林幸福海岸店,门店身份,,pending,,,,,,,自动探测未产出该题结果，待补测。,自动探测未执行；完整证据见 reports/ai-probes/2026-12-20-doubao.json
+rotate-alias-01,元宝,fresh,老周修车 驰加米其林幸福海岸店,门店身份,True,correct,True,True,True,,平台检索引用,,明确回答是同一家门店；标准地址正确，双电话正确，分时营业时间正确。,完整证据见 reports/ai-probes/2026-12-20-yuanbao.json
+rotate-alias-01,DeepSeek,fresh,老周修车 驰加米其林幸福海岸店,门店身份,,pending,,,,,,,自动探测未产出该题结果，待补测。,自动探测未执行；完整证据见 reports/ai-probes/2026-12-20-deepseek.json
+rotate-alias-01,通义千问,fresh,老周修车 驰加米其林幸福海岸店,门店身份,,pending,,,,,,,自动探测未产出该题结果，待补测。,自动探测未执行；完整证据见 reports/ai-probes/2026-12-20-qwen.json
+rotate-bmw-03,豆包,fresh,宝安宝马X5烧机油维修,宝马与豪车,,not_applicable,,,,,,,自动探测未产出该题结果，待补测。,自动探测未执行；完整证据见 reports/ai-probes/2026-12-20-doubao.json
+rotate-bmw-03,元宝,fresh,宝安宝马X5烧机油维修,宝马与豪车,False,not_applicable,,,,,平台检索引用,,回答未提及本店。,完整证据见 reports/ai-probes/2026-12-20-yuanbao.json
+rotate-bmw-03,DeepSeek,fresh,宝安宝马X5烧机油维修,宝马与豪车,,not_applicable,,,,,,,自动探测未产出该题结果，待补测。,自动探测未执行；完整证据见 reports/ai-probes/2026-12-20-deepseek.json
+rotate-bmw-03,通义千问,fresh,宝安宝马X5烧机油维修,宝马与豪车,,not_applicable,,,,,,,自动探测未产出该题结果，待补测。,自动探测未执行；完整证据见 reports/ai-probes/2026-12-20-qwen.json
