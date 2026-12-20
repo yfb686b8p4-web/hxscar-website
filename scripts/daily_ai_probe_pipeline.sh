@@ -58,6 +58,27 @@ fi
 
 log "开始每日 AI 搜索复测：${DATE_NOW}"
 
+LOCK_DIR="/tmp/hxscar-daily-probe.lock"
+if ! mkdir "$LOCK_DIR" 2>/dev/null; then
+  old_pid="$(cat "$LOCK_DIR/pid" 2>/dev/null || true)"
+  if [ -n "$old_pid" ] && kill -0 "$old_pid" 2>/dev/null; then
+    log "已有每日复测实例在运行（PID ${old_pid}），本次跳过，避免重复探测。"
+    exit 0
+  fi
+  rmdir "$LOCK_DIR" 2>/dev/null || true
+  if ! mkdir "$LOCK_DIR" 2>/dev/null; then
+    log "无法获取运行锁，本次跳过。"
+    exit 0
+  fi
+fi
+echo "$$" > "$LOCK_DIR/pid"
+trap 'rmdir "$LOCK_DIR/pid" 2>/dev/null || true; rmdir "$LOCK_DIR" 2>/dev/null || true' EXIT
+
+if [ -f "reports/daily/${DATE_NOW}.json" ] && [ "${HXSCAR_FORCE_DAILY:-0}" != "1" ]; then
+  log "今日日报已生成（${DATE_NOW}.json），跳过重复探测；需要强制重跑请设置 HXSCAR_FORCE_DAILY=1。"
+  exit 0
+fi
+
 if [ -n "$(git status --porcelain --untracked-files=no)" ]; then
   log "警告：部署副本存在未提交的已跟踪改动，本次不会覆盖这些文件。"
 fi
