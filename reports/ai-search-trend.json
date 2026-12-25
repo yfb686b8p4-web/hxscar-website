@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20",
+  "generated_at": "2026-12-25",
   "window_days": 7,
-  "samples": 2,
+  "samples": 3,
   "points": [
     {
       "date": "2026-12-19",
@@ -39,6 +39,25 @@
       "entity_rate": 50.0,
       "full_info_rate": 50.0,
       "service_hit_rate": 25.0,
+      "service_top3_rate": 0.0
+    },
+    {
+      "date": "2026-12-25",
+      "generated_at": "2026-12-25T09:36:51.565795+08:00",
+      "completed": 0,
+      "total": 24,
+      "pending": 24,
+      "effective_hits": 0,
+      "entity_correct": 0,
+      "entity_completed": 0,
+      "full_info_correct": 0,
+      "service_hits": 0,
+      "service_completed": 0,
+      "service_top1": 0,
+      "service_top3": 0,
+      "entity_rate": 0.0,
+      "full_info_rate": 0.0,
+      "service_hit_rate": 0.0,
       "service_top3_rate": 0.0
     }
   ],
@@ -87,7 +106,7 @@
   "next_actions": [
     "优先统一地图、工商聚合页和公众号中的实体关系。",
     "优先补齐标准地址、双电话和分时营业时间。",
-    "继续跟踪腾讯地图标准 POI 公开索引。",
-    "至少积累 3 天样本后再判断趋势或调整内容。"
+    "暂停新增同义官网内容，先补真实第三方引用与本地店铺页。",
+    "继续跟踪腾讯地图标准 POI 公开索引。"
   ]
 }
