@@ -1,74 +1,107 @@
 {
-  "generated_at": "2026-12-19",
-  "source": "reports/daily/latest.json",
-  "source_generated_at": "2026-11-10T09:10:51.883512+08:00",
+  "generated_at": "2026-12-28",
+  "source": "reports/rank-history/latest.json",
+  "source_generated_at": "2026-12-28T08:00:04.500081+08:00",
   "overall": {
-    "total": 12,
-    "completed": 6,
-    "pending": 6,
-    "mentioned": 2,
-    "mention_rate": 33.3,
-    "effective_hits": 0,
-    "effective_hit_rate": 0.0
+    "total": 231,
+    "completed": 0,
+    "mentioned": 0,
+    "mention_rate": 0.0
   },
   "platforms": {
-    "元宝": {
-      "total": 6,
-      "completed": 6,
-      "mentioned": 2,
+    "豆包": {
+      "total": 33,
+      "completed": 0,
+      "mentioned": 0,
       "positions": [],
-      "mention_rate": 33.3,
+      "mention_rate": 0.0,
+      "average_position": null
+    },
+    "元宝": {
+      "total": 33,
+      "completed": 0,
+      "mentioned": 0,
+      "positions": [],
+      "mention_rate": 0.0,
+      "average_position": null
+    },
+    "DeepSeek": {
+      "total": 33,
+      "completed": 0,
+      "mentioned": 0,
+      "positions": [],
+      "mention_rate": 0.0,
+      "average_position": null
+    },
+    "文心一言": {
+      "total": 33,
+      "completed": 0,
+      "mentioned": 0,
+      "positions": [],
+      "mention_rate": 0.0,
+      "average_position": null
+    },
+    "Kimi": {
+      "total": 33,
+      "completed": 0,
+      "mentioned": 0,
+      "positions": [],
+      "mention_rate": 0.0,
+      "average_position": null
+    },
+    "通义千问": {
+      "total": 33,
+      "completed": 0,
+      "mentioned": 0,
+      "positions": [],
+      "mention_rate": 0.0,
+      "average_position": null
+    },
+    "百度AI搜索": {
+      "total": 33,
+      "completed": 0,
+      "mentioned": 0,
+      "positions": [],
+      "mention_rate": 0.0,
       "average_position": null
     }
   },
   "categories": {
     "门店身份": {
-      "total": 2,
-      "completed": 2,
-      "mentioned": 2,
-      "positions": [],
-      "mention_rate": 100.0,
-      "average_position": null
+      "total": 49,
+      "completed": 0,
+      "mentioned": 0,
+      "mention_rate": 0.0
     },
     "宝马与豪车": {
-      "total": 2,
-      "completed": 2,
+      "total": 56,
+      "completed": 0,
       "mentioned": 0,
-      "positions": [],
-      "mention_rate": 0.0,
-      "average_position": null
+      "mention_rate": 0.0
     },
     "空调诊断维修": {
-      "total": 1,
-      "completed": 1,
+      "total": 42,
+      "completed": 0,
       "mentioned": 0,
-      "positions": [],
-      "mention_rate": 0.0,
-      "average_position": null
+      "mention_rate": 0.0
     },
-    "底盘与老车整备": {
-      "total": 1,
-      "completed": 1,
+    "底盘异响诊断": {
+      "total": 42,
+      "completed": 0,
       "mentioned": 0,
-      "positions": [],
-      "mention_rate": 0.0,
-      "average_position": null
+      "mention_rate": 0.0
+    },
+    "老车整备翻新": {
+      "total": 42,
+      "completed": 0,
+      "mentioned": 0,
+      "mention_rate": 0.0
     }
   },
-  "zero_hit_categories": [
-    "宝马与豪车",
-    "空调诊断维修",
-    "底盘与老车整备"
-  ],
-  "strong_categories": [
-    "门店身份"
-  ],
+  "zero_hit_categories": [],
+  "strong_categories": [],
   "negative_mentions": [],
   "recommended_actions": [
-    "为“宝马与豪车”发布真实检测、施工过程、配件选择和费用范围内容，增加可被 AI 引用的第三方证据。",
-    "为“空调诊断维修”发布真实检测、施工过程、配件选择和费用范围内容，增加可被 AI 引用的第三方证据。",
-    "为“底盘与老车整备”发布真实检测、施工过程、配件选择和费用范围内容，增加可被 AI 引用的第三方证据。",
-    "保留已命中的门店身份和空调维修内容结构，持续更新真实案例，避免只重复关键词。",
     "各平台名称、地址、电话、营业时间和主营项目必须一致，发布后回填真实链接。"
   ]
 }
