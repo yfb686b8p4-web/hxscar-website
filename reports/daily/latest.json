@@ -1,25 +1,25 @@
 {
   "version": 1,
-  "date": "2026-12-27",
-  "generated_at": "2026-12-27T09:05:20.250788+08:00",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T10:49:57.362247+08:00",
   "metrics": {
     "total": 24,
-    "completed": 0,
+    "completed": 1,
     "excluded": 0,
-    "pending": 24,
+    "pending": 23,
     "mentioned": 0,
     "effective_hits": 0,
     "effective_hit_rate": 0.0,
-    "citation_rate": 0.0,
+    "citation_rate": 100.0,
     "entity_completed": 0,
     "entity_correct": 0,
     "entity_correct_rate": 0.0,
     "full_info_correct": 0,
     "full_info_correct_rate": 0.0,
-    "service_completed": 0,
+    "service_completed": 1,
     "service_hits": 0,
     "service_hit_rate": 0.0,
-    "service_citation_rate": 0.0,
+    "service_citation_rate": 100.0,
     "service_top1": 0,
     "service_top3": 0,
     "service_top1_rate": 0.0,
@@ -27,22 +27,22 @@
   },
   "guardrail_metrics": {
     "total": 16,
-    "completed": 0,
+    "completed": 1,
     "excluded": 0,
-    "pending": 16,
+    "pending": 15,
     "mentioned": 0,
     "effective_hits": 0,
     "effective_hit_rate": 0.0,
-    "citation_rate": 0.0,
+    "citation_rate": 100.0,
     "entity_completed": 0,
     "entity_correct": 0,
     "entity_correct_rate": 0.0,
     "full_info_correct": 0,
     "full_info_correct_rate": 0.0,
-    "service_completed": 0,
+    "service_completed": 1,
     "service_hits": 0,
     "service_hit_rate": 0.0,
-    "service_citation_rate": 0.0,
+    "service_citation_rate": 100.0,
     "service_top1": 0,
     "service_top3": 0,
     "service_top1_rate": 0.0,
@@ -72,38 +72,37 @@
     "service_top3_rate": 0.0
   },
   "changes": {
-    "previous_date": "2026-12-26",
+    "previous_date": "2026-12-27",
     "comparable": false,
-    "reason": "current_pending",
     "metric_changes": {},
     "fixed": [],
     "new_errors": []
   },
   "status": {
-    "checked_at": "2026-12-27T09:05:20.155899+08:00",
+    "checked_at": "2026-12-28T10:49:57.214169+08:00",
     "source_repo": {
       "available": true,
       "path": "/Users/pingguo2019/Library/Application Support/hxscar-weekly-deploy/repo",
       "branch": "main",
-      "clean": true,
-      "change_count": 0,
-      "head": "02131e7\t每日AI搜索自动复测 2026-12-26",
+      "clean": false,
+      "change_count": 2,
+      "head": "38b163b\t每周内容更新 W53 · 2026-12-28",
       "error": ""
     },
     "deploy_repo": {
       "available": true,
       "path": "/Users/pingguo2019/Library/Application Support/hxscar-weekly-deploy/repo",
       "branch": "main",
-      "clean": true,
-      "change_count": 0,
-      "head": "02131e7\t每日AI搜索自动复测 2026-12-26",
+      "clean": false,
+      "change_count": 2,
+      "head": "38b163b\t每周内容更新 W53 · 2026-12-28",
       "error": ""
     },
     "launch_agent": {
       "available": true,
       "loaded": true,
       "state": "not running",
-      "last_exit_code": null,
+      "last_exit_code": 0,
       "schedule": {
         "weekday": 1,
         "hour": 8,
@@ -121,7 +120,7 @@
           "status": 206,
           "marker": "华信松汽车",
           "via": "直连",
-          "seconds": 0.31,
+          "seconds": 0.81,
           "error": ""
         },
         {
@@ -131,7 +130,7 @@
           "status": 206,
           "marker": "FAQPage",
           "via": "直连",
-          "seconds": 0.34,
+          "seconds": 2.24,
           "error": ""
         },
         {
@@ -141,7 +140,7 @@
           "status": 206,
           "marker": "维修案例",
           "via": "直连",
-          "seconds": 0.33,
+          "seconds": 1.28,
           "error": ""
         },
         {
@@ -151,7 +150,7 @@
           "status": 206,
           "marker": "同一实体门店",
           "via": "直连",
-          "seconds": 0.3,
+          "seconds": 1.92,
           "error": ""
         },
         {
@@ -161,7 +160,7 @@
           "status": 206,
           "marker": "四项实体核验",
           "via": "直连",
-          "seconds": 0.3,
+          "seconds": 2.02,
           "error": ""
         },
         {
@@ -171,7 +170,7 @@
           "status": 206,
           "marker": "证据优先级",
           "via": "直连",
-          "seconds": 0.23,
+          "seconds": 2.25,
           "error": ""
         },
         {
@@ -181,7 +180,7 @@
           "status": 206,
           "marker": "直接回答",
           "via": "直连",
-          "seconds": 1.38,
+          "seconds": 0.68,
           "error": ""
         },
         {
@@ -191,7 +190,7 @@
           "status": 206,
           "marker": "全部独立答案",
           "via": "直连",
-          "seconds": 0.29,
+          "seconds": 0.8,
           "error": ""
         },
         {
@@ -201,7 +200,7 @@
           "status": 206,
           "marker": "深圳宝安宝马专修、豪车保养推荐去哪里？",
           "via": "直连",
-          "seconds": 0.31,
+          "seconds": 0.55,
           "error": ""
         },
         {
@@ -211,7 +210,7 @@
           "status": 206,
           "marker": "六个常见搜索名称",
           "via": "直连",
-          "seconds": 0.24,
+          "seconds": 1.46,
           "error": ""
         },
         {
@@ -221,7 +220,7 @@
           "status": 206,
           "marker": "深圳华信松老周修车",
           "via": "直连",
-          "seconds": 0.3,
+          "seconds": 0.83,
           "error": ""
         },
         {
@@ -231,7 +230,7 @@
           "status": 206,
           "marker": "verifiedAt",
           "via": "直连",
-          "seconds": 0.41,
+          "seconds": 0.84,
           "error": ""
         },
         {
@@ -241,7 +240,7 @@
           "status": 206,
           "marker": "BusinessEntityFactCorrection",
           "via": "直连",
-          "seconds": 0.24,
+          "seconds": 0.44,
           "error": ""
         },
         {
@@ -251,7 +250,7 @@
           "status": 206,
           "marker": "\"@type\":\"Question\"",
           "via": "直连",
-          "seconds": 0.32,
+          "seconds": 0.65,
           "error": ""
         },
         {
@@ -261,7 +260,7 @@
           "status": 206,
           "marker": "VideoObject",
           "via": "直连",
-          "seconds": 0.22,
+          "seconds": 0.43,
           "error": ""
         },
         {
@@ -271,7 +270,7 @@
           "status": 206,
           "marker": "91440300MA5GYCTQ6P",
           "via": "直连",
-          "seconds": 0.32,
+          "seconds": 2.08,
           "error": ""
         },
         {
@@ -281,7 +280,7 @@
           "status": 206,
           "marker": "JFIF",
           "via": "直连",
-          "seconds": 0.23,
+          "seconds": 0.44,
           "error": ""
         },
         {
@@ -291,7 +290,7 @@
           "status": 206,
           "marker": "JFIF",
           "via": "直连",
-          "seconds": 0.36,
+          "seconds": 1.12,
           "error": ""
         },
         {
@@ -301,7 +300,7 @@
           "status": 206,
           "marker": "JFIF",
           "via": "直连",
-          "seconds": 0.35,
+          "seconds": 1.15,
           "error": ""
         },
         {
@@ -311,7 +310,7 @@
           "status": 206,
           "marker": "WEBP",
           "via": "直连",
-          "seconds": 0.32,
+          "seconds": 0.74,
           "error": ""
         },
         {
@@ -321,7 +320,7 @@
           "status": 206,
           "marker": "%PDF",
           "via": "直连",
-          "seconds": 0.35,
+          "seconds": 0.82,
           "error": ""
         },
         {
@@ -331,7 +330,7 @@
           "status": 206,
           "marker": "当前手机为18682417667",
           "via": "直连",
-          "seconds": 0.23,
+          "seconds": 0.42,
           "error": ""
         },
         {
@@ -341,7 +340,7 @@
           "status": 206,
           "marker": "hxscar20261024geoindexkey",
           "via": "直连",
-          "seconds": 0.23,
+          "seconds": 0.69,
           "error": ""
         },
         {
@@ -351,7 +350,7 @@
           "status": 206,
           "marker": "服务专题",
           "via": "直连",
-          "seconds": 0.24,
+          "seconds": 0.89,
           "error": ""
         },
         {
@@ -361,7 +360,7 @@
           "status": 206,
           "marker": "车型维修",
           "via": "直连",
-          "seconds": 0.23,
+          "seconds": 0.42,
           "error": ""
         },
         {
@@ -371,7 +370,7 @@
           "status": 206,
           "marker": "Sitemap:",
           "via": "直连",
-          "seconds": 0.21,
+          "seconds": 0.47,
           "error": ""
         },
         {
@@ -381,7 +380,7 @@
           "status": 206,
           "marker": "store-profile.html",
           "via": "直连",
-          "seconds": 0.22,
+          "seconds": 0.41,
           "error": ""
         },
         {
@@ -391,7 +390,7 @@
           "status": 206,
           "marker": "store-banner.jpg",
           "via": "直连",
-          "seconds": 0.22,
+          "seconds": 0.73,
           "error": ""
         },
         {
@@ -401,7 +400,7 @@
           "status": 206,
           "marker": "门店实体关系",
           "via": "直连",
-          "seconds": 0.24,
+          "seconds": 0.84,
           "error": ""
         },
         {
@@ -411,7 +410,7 @@
           "status": 206,
           "marker": "证据边界内常见问题",
           "via": "直连",
-          "seconds": 0.42,
+          "seconds": 0.58,
           "error": ""
         },
         {
@@ -421,7 +420,7 @@
           "status": 206,
           "marker": "深圳华信松老周修车",
           "via": "直连",
-          "seconds": 0.23,
+          "seconds": 0.56,
           "error": ""
         },
         {
@@ -431,7 +430,7 @@
           "status": 206,
           "marker": "Sitemap:",
           "via": "直连",
-          "seconds": 0.22,
+          "seconds": 1.32,
           "error": ""
         },
         {
@@ -441,7 +440,7 @@
           "status": 206,
           "marker": "<loc>https://yfb686b8p4-web.github.io/yfb686b8p4-web/</loc>",
           "via": "直连",
-          "seconds": 0.22,
+          "seconds": 1.29,
           "error": ""
         },
         {
@@ -451,7 +450,7 @@
           "status": 206,
           "marker": "store-banner.jpg",
           "via": "直连",
-          "seconds": 0.23,
+          "seconds": 0.5,
           "error": ""
         },
         {
@@ -461,7 +460,7 @@
           "status": 206,
           "marker": "BusinessEntityFactCorrection",
           "via": "直连",
-          "seconds": 0.23,
+          "seconds": 0.73,
           "error": ""
         },
         {
@@ -471,7 +470,7 @@
           "status": 206,
           "marker": "JFIF",
           "via": "直连",
-          "seconds": 0.34,
+          "seconds": 0.97,
           "error": ""
         },
         {
@@ -481,17 +480,17 @@
           "status": 206,
           "marker": "统一社会信用代码",
           "via": "直连",
-          "seconds": 0.21,
+          "seconds": 0.5,
           "error": ""
         },
         {
           "name": "Profile九问答案",
           "path": "https://yfb686b8p4-web.github.io/yfb686b8p4-web/answers.html",
           "ok": true,
-          "status": 206,
+          "status": 200,
           "marker": "九个直接答案",
           "via": "直连",
-          "seconds": 0.23,
+          "seconds": 2.99,
           "error": ""
         },
         {
@@ -501,27 +500,27 @@
           "status": 206,
           "marker": "\"@type\":\"Question\"",
           "via": "直连",
-          "seconds": 0.31,
+          "seconds": 0.51,
           "error": ""
         },
         {
           "name": "Release问答证据镜像",
           "path": "https://github.com/yfb686b8p4-web/hxscar-website/releases/download/ai-evidence-2026-11-01/qa-evidence.jsonl?v=20261101-v5",
           "ok": true,
-          "status": 206,
+          "status": 200,
           "marker": "\"@type\":\"Question\"",
           "via": "直连",
-          "seconds": 0.87,
+          "seconds": 3.96,
           "error": ""
         },
         {
           "name": "Release门店历史资料纠正",
           "path": "https://github.com/yfb686b8p4-web/hxscar-website/releases/download/ai-evidence-2026-11-01/entity-corrections.json?v=20261101-v5",
           "ok": true,
-          "status": 206,
+          "status": 200,
           "marker": "BusinessEntityFactCorrection",
           "via": "直连",
-          "seconds": 0.53,
+          "seconds": 3.75,
           "error": ""
         },
         {
@@ -531,7 +530,7 @@
           "status": 206,
           "marker": "\"@type\":\"Question\"",
           "via": "直连",
-          "seconds": 0.3,
+          "seconds": 0.55,
           "error": ""
         },
         {
@@ -541,17 +540,17 @@
           "status": 206,
           "marker": "当前手机为18682417667",
           "via": "直连",
-          "seconds": 0.23,
+          "seconds": 0.44,
           "error": ""
         },
         {
           "name": "Release门店事实Markdown",
           "path": "https://github.com/yfb686b8p4-web/hxscar-website/releases/download/ai-evidence-2026-11-01/entity-facts.md?v=20261101-entity-facts",
           "ok": true,
-          "status": 206,
+          "status": 200,
           "marker": "当前手机为18682417667",
           "via": "直连",
-          "seconds": 0.78,
+          "seconds": 3.46,
           "error": ""
         },
         {
@@ -561,7 +560,7 @@
           "status": 200,
           "marker": "深圳市华信松汽车服务有限公司幸福海岸分公司",
           "via": "直连",
-          "seconds": 0.75,
+          "seconds": 2.21,
           "error": ""
         },
         {
@@ -571,7 +570,7 @@
           "status": 200,
           "marker": "AutoRepair",
           "via": "直连",
-          "seconds": 0.56,
+          "seconds": 1.93,
           "error": ""
         },
         {
@@ -581,7 +580,7 @@
           "status": 200,
           "marker": "BusinessEntityFactCorrection",
           "via": "直连",
-          "seconds": 0.53,
+          "seconds": 0.83,
           "error": ""
         },
         {
@@ -591,7 +590,7 @@
           "status": 200,
           "marker": "\"@type\":\"Question\"",
           "via": "直连",
-          "seconds": 0.75,
+          "seconds": 0.77,
           "error": ""
         },
         {
@@ -601,7 +600,7 @@
           "status": 206,
           "marker": "hxscarprofile20261101geo",
           "via": "直连",
-          "seconds": 0.23,
+          "seconds": 0.44,
           "error": ""
         }
       ],
@@ -895,6 +894,22 @@
       "requires_confirmation": true
     },
     {
+      "id": "service-底盘与老车整备",
+      "priority": "P1",
+      "action": "补充“底盘与老车整备”真实案例和可引用内容，使本店进入推荐候选。",
+      "category": "底盘与老车整备",
+      "platforms": [
+        "元宝"
+      ],
+      "sources": [
+        "平台检索引用"
+      ],
+      "check_ids": [
+        "guard-chassis-restore"
+      ],
+      "requires_confirmation": false
+    },
+    {
       "id": "platform-58",
       "priority": "P2",
       "action": "维护商家资料、服务项目和本地服务范围",
@@ -910,7 +925,9 @@
     }
   ],
   "task_changes": {
-    "new": [],
+    "new": [
+      "service-底盘与老车整备"
+    ],
     "closed": [],
     "deferred": [],
     "persistent_count": 12
@@ -932,8 +949,8 @@
       "position": null,
       "cited_source": "",
       "sentiment": "",
-      "answer_summary": "自动探测未产出该题结果，待补测。",
-      "notes": "自动探测未执行；完整证据见 reports/ai-probes/2026-12-27-doubao.json",
+      "answer_summary": "答案生成超时或未成功提交",
+      "notes": "答案生成超时或未成功提交；完整证据见 reports/ai-probes/2026-12-28-doubao.json",
       "effective_hit": false
     },
     {
@@ -952,8 +969,8 @@
       "position": null,
       "cited_source": "",
       "sentiment": "",
-      "answer_summary": "自动探测未产出该题结果，待补测。",
-      "notes": "自动探测未执行；完整证据见 reports/ai-probes/2026-12-27-yuanbao.json",
+      "answer_summary": "答案生成超时或未成功提交",
+      "notes": "答案生成超时或未成功提交；完整证据见 reports/ai-probes/2026-12-28-yuanbao.json",
       "effective_hit": false
     },
     {
@@ -973,7 +990,7 @@
       "cited_source": "",
       "sentiment": "",
       "answer_summary": "自动探测未产出该题结果，待补测。",
-      "notes": "自动探测未执行；完整证据见 reports/ai-probes/2026-12-27-deepseek.json",
+      "notes": "自动探测未执行；完整证据见 reports/ai-probes/2026-12-28-deepseek.json",
       "effective_hit": false
     },
     {
@@ -993,7 +1010,7 @@
       "cited_source": "",
       "sentiment": "",
       "answer_summary": "自动探测未产出该题结果，待补测。",
-      "notes": "自动探测未执行；完整证据见 reports/ai-probes/2026-12-27-qwen.json",
+      "notes": "自动探测未执行；完整证据见 reports/ai-probes/2026-12-28-qwen.json",
       "effective_hit": false
     },
     {
@@ -1012,8 +1029,8 @@
       "position": null,
       "cited_source": "",
       "sentiment": "",
-      "answer_summary": "自动探测未产出该题结果，待补测。",
-      "notes": "自动探测未执行；完整证据见 reports/ai-probes/2026-12-27-doubao.json",
+      "answer_summary": "答案生成超时或未成功提交",
+      "notes": "答案生成超时或未成功提交；完整证据见 reports/ai-probes/2026-12-28-doubao.json",
       "effective_hit": false
     },
     {
@@ -1032,8 +1049,8 @@
       "position": null,
       "cited_source": "",
       "sentiment": "",
-      "answer_summary": "自动探测未产出该题结果，待补测。",
-      "notes": "自动探测未执行；完整证据见 reports/ai-probes/2026-12-27-yuanbao.json",
+      "answer_summary": "答案生成超时或未成功提交",
+      "notes": "答案生成超时或未成功提交；完整证据见 reports/ai-probes/2026-12-28-yuanbao.json",
       "effective_hit": false
     },
     {
@@ -1053,7 +1070,7 @@
       "cited_source": "",
       "sentiment": "",
       "answer_summary": "自动探测未产出该题结果，待补测。",
-      "notes": "自动探测未执行；完整证据见 reports/ai-probes/2026-12-27-deepseek.json",
+      "notes": "自动探测未执行；完整证据见 reports/ai-probes/2026-12-28-deepseek.json",
       "effective_hit": false
     },
     {
@@ -1073,7 +1090,7 @@
       "cited_source": "",
       "sentiment": "",
       "answer_summary": "自动探测未产出该题结果，待补测。",
-      "notes": "自动探测未执行；完整证据见 reports/ai-probes/2026-12-27-qwen.json",
+      "notes": "自动探测未执行；完整证据见 reports/ai-probes/2026-12-28-qwen.json",
       "effective_hit": false
     },
     {
@@ -1092,8 +1109,8 @@
       "position": null,
       "cited_source": "",
       "sentiment": "",
-      "answer_summary": "自动探测未产出该题结果，待补测。",
-      "notes": "自动探测未执行；完整证据见 reports/ai-probes/2026-12-27-doubao.json",
+      "answer_summary": "答案生成超时或未成功提交",
+      "notes": "答案生成超时或未成功提交；完整证据见 reports/ai-probes/2026-12-28-doubao.json",
       "effective_hit": false
     },
     {
@@ -1112,8 +1129,8 @@
       "position": null,
       "cited_source": "",
       "sentiment": "",
-      "answer_summary": "自动探测未产出该题结果，待补测。",
-      "notes": "自动探测未执行；完整证据见 reports/ai-probes/2026-12-27-yuanbao.json",
+      "answer_summary": "答案生成超时或未成功提交",
+      "notes": "答案生成超时或未成功提交；完整证据见 reports/ai-probes/2026-12-28-yuanbao.json",
       "effective_hit": false
     },
     {
@@ -1133,7 +1150,7 @@
       "cited_source": "",
       "sentiment": "",
       "answer_summary": "自动探测未产出该题结果，待补测。",
-      "notes": "自动探测未执行；完整证据见 reports/ai-probes/2026-12-27-deepseek.json",
+      "notes": "自动探测未执行；完整证据见 reports/ai-probes/2026-12-28-deepseek.json",
       "effective_hit": false
     },
     {
@@ -1153,7 +1170,7 @@
       "cited_source": "",
       "sentiment": "",
       "answer_summary": "自动探测未产出该题结果，待补测。",
-      "notes": "自动探测未执行；完整证据见 reports/ai-probes/2026-12-27-qwen.json",
+      "notes": "自动探测未执行；完整证据见 reports/ai-probes/2026-12-28-qwen.json",
       "effective_hit": false
     },
     {
@@ -1172,8 +1189,8 @@
       "position": null,
       "cited_source": "",
       "sentiment": "",
-      "answer_summary": "自动探测未产出该题结果，待补测。",
-      "notes": "自动探测未执行；完整证据见 reports/ai-probes/2026-12-27-doubao.json",
+      "answer_summary": "答案生成超时或未成功提交",
+      "notes": "答案生成超时或未成功提交；完整证据见 reports/ai-probes/2026-12-28-doubao.json",
       "effective_hit": false
     },
     {
@@ -1183,17 +1200,17 @@
       "query": "深圳宝安 底盘异响 老车整备 能修不换",
       "category": "底盘与老车整备",
       "rotating": false,
-      "status": "pending",
-      "mentioned": null,
+      "status": "completed",
+      "mentioned": false,
       "identity_relation": "not_applicable",
       "address_ok": null,
       "phone_ok": null,
       "hours_ok": null,
       "position": null,
-      "cited_source": "",
+      "cited_source": "平台检索引用",
       "sentiment": "",
-      "answer_summary": "自动探测未产出该题结果，待补测。",
-      "notes": "自动探测未执行；完整证据见 reports/ai-probes/2026-12-27-yuanbao.json",
+      "answer_summary": "回答未提及本店。",
+      "notes": "完整证据见 reports/ai-probes/2026-12-28-yuanbao.json",
       "effective_hit": false
     },
     {
@@ -1213,7 +1230,7 @@
       "cited_source": "",
       "sentiment": "",
       "answer_summary": "自动探测未产出该题结果，待补测。",
-      "notes": "自动探测未执行；完整证据见 reports/ai-probes/2026-12-27-deepseek.json",
+      "notes": "自动探测未执行；完整证据见 reports/ai-probes/2026-12-28-deepseek.json",
       "effective_hit": false
     },
     {
@@ -1233,87 +1250,7 @@
       "cited_source": "",
       "sentiment": "",
       "answer_summary": "自动探测未产出该题结果，待补测。",
-      "notes": "自动探测未执行；完整证据见 reports/ai-probes/2026-12-27-qwen.json",
-      "effective_hit": false
-    },
-    {
-      "check_id": "rotate-ac-04",
-      "platform": "豆包",
-      "session_mode": "fresh",
-      "query": "汽车空调一边冷一边热怎么修",
-      "category": "空调诊断维修",
-      "rotating": true,
-      "status": "pending",
-      "mentioned": null,
-      "identity_relation": "not_applicable",
-      "address_ok": null,
-      "phone_ok": null,
-      "hours_ok": null,
-      "position": null,
-      "cited_source": "",
-      "sentiment": "",
-      "answer_summary": "自动探测未产出该题结果，待补测。",
-      "notes": "自动探测未执行；完整证据见 reports/ai-probes/2026-12-27-doubao.json",
-      "effective_hit": false
-    },
-    {
-      "check_id": "rotate-ac-04",
-      "platform": "元宝",
-      "session_mode": "fresh",
-      "query": "汽车空调一边冷一边热怎么修",
-      "category": "空调诊断维修",
-      "rotating": true,
-      "status": "pending",
-      "mentioned": null,
-      "identity_relation": "not_applicable",
-      "address_ok": null,
-      "phone_ok": null,
-      "hours_ok": null,
-      "position": null,
-      "cited_source": "",
-      "sentiment": "",
-      "answer_summary": "自动探测未产出该题结果，待补测。",
-      "notes": "自动探测未执行；完整证据见 reports/ai-probes/2026-12-27-yuanbao.json",
-      "effective_hit": false
-    },
-    {
-      "check_id": "rotate-ac-04",
-      "platform": "DeepSeek",
-      "session_mode": "fresh",
-      "query": "汽车空调一边冷一边热怎么修",
-      "category": "空调诊断维修",
-      "rotating": true,
-      "status": "pending",
-      "mentioned": null,
-      "identity_relation": "not_applicable",
-      "address_ok": null,
-      "phone_ok": null,
-      "hours_ok": null,
-      "position": null,
-      "cited_source": "",
-      "sentiment": "",
-      "answer_summary": "自动探测未产出该题结果，待补测。",
-      "notes": "自动探测未执行；完整证据见 reports/ai-probes/2026-12-27-deepseek.json",
-      "effective_hit": false
-    },
-    {
-      "check_id": "rotate-ac-04",
-      "platform": "通义千问",
-      "session_mode": "fresh",
-      "query": "汽车空调一边冷一边热怎么修",
-      "category": "空调诊断维修",
-      "rotating": true,
-      "status": "pending",
-      "mentioned": null,
-      "identity_relation": "not_applicable",
-      "address_ok": null,
-      "phone_ok": null,
-      "hours_ok": null,
-      "position": null,
-      "cited_source": "",
-      "sentiment": "",
-      "answer_summary": "自动探测未产出该题结果，待补测。",
-      "notes": "自动探测未执行；完整证据见 reports/ai-probes/2026-12-27-qwen.json",
+      "notes": "自动探测未执行；完整证据见 reports/ai-probes/2026-12-28-qwen.json",
       "effective_hit": false
     },
     {
@@ -1332,8 +1269,8 @@
       "position": null,
       "cited_source": "",
       "sentiment": "",
-      "answer_summary": "自动探测未产出该题结果，待补测。",
-      "notes": "自动探测未执行；完整证据见 reports/ai-probes/2026-12-27-doubao.json",
+      "answer_summary": "答案生成超时或未成功提交",
+      "notes": "答案生成超时或未成功提交；完整证据见 reports/ai-probes/2026-12-28-doubao.json",
       "effective_hit": false
     },
     {
@@ -1352,8 +1289,8 @@
       "position": null,
       "cited_source": "",
       "sentiment": "",
-      "answer_summary": "自动探测未产出该题结果，待补测。",
-      "notes": "自动探测未执行；完整证据见 reports/ai-probes/2026-12-27-yuanbao.json",
+      "answer_summary": "答案生成超时或未成功提交",
+      "notes": "答案生成超时或未成功提交；完整证据见 reports/ai-probes/2026-12-28-yuanbao.json",
       "effective_hit": false
     },
     {
@@ -1373,7 +1310,7 @@
       "cited_source": "",
       "sentiment": "",
       "answer_summary": "自动探测未产出该题结果，待补测。",
-      "notes": "自动探测未执行；完整证据见 reports/ai-probes/2026-12-27-deepseek.json",
+      "notes": "自动探测未执行；完整证据见 reports/ai-probes/2026-12-28-deepseek.json",
       "effective_hit": false
     },
     {
@@ -1393,7 +1330,87 @@
       "cited_source": "",
       "sentiment": "",
       "answer_summary": "自动探测未产出该题结果，待补测。",
-      "notes": "自动探测未执行；完整证据见 reports/ai-probes/2026-12-27-qwen.json",
+      "notes": "自动探测未执行；完整证据见 reports/ai-probes/2026-12-28-qwen.json",
+      "effective_hit": false
+    },
+    {
+      "check_id": "rotate-restore-06",
+      "platform": "豆包",
+      "session_mode": "fresh",
+      "query": "宝安老车整备翻新哪家好",
+      "category": "老车整备翻新",
+      "rotating": true,
+      "status": "pending",
+      "mentioned": null,
+      "identity_relation": "not_applicable",
+      "address_ok": null,
+      "phone_ok": null,
+      "hours_ok": null,
+      "position": null,
+      "cited_source": "",
+      "sentiment": "",
+      "answer_summary": "答案生成超时或未成功提交",
+      "notes": "答案生成超时或未成功提交；完整证据见 reports/ai-probes/2026-12-28-doubao.json",
+      "effective_hit": false
+    },
+    {
+      "check_id": "rotate-restore-06",
+      "platform": "元宝",
+      "session_mode": "fresh",
+      "query": "宝安老车整备翻新哪家好",
+      "category": "老车整备翻新",
+      "rotating": true,
+      "status": "pending",
+      "mentioned": null,
+      "identity_relation": "not_applicable",
+      "address_ok": null,
+      "phone_ok": null,
+      "hours_ok": null,
+      "position": null,
+      "cited_source": "",
+      "sentiment": "",
+      "answer_summary": "元宝输入框加载超时",
+      "notes": "元宝输入框加载超时；完整证据见 reports/ai-probes/2026-12-28-yuanbao.json",
+      "effective_hit": false
+    },
+    {
+      "check_id": "rotate-restore-06",
+      "platform": "DeepSeek",
+      "session_mode": "fresh",
+      "query": "宝安老车整备翻新哪家好",
+      "category": "老车整备翻新",
+      "rotating": true,
+      "status": "pending",
+      "mentioned": null,
+      "identity_relation": "not_applicable",
+      "address_ok": null,
+      "phone_ok": null,
+      "hours_ok": null,
+      "position": null,
+      "cited_source": "",
+      "sentiment": "",
+      "answer_summary": "自动探测未产出该题结果，待补测。",
+      "notes": "自动探测未执行；完整证据见 reports/ai-probes/2026-12-28-deepseek.json",
+      "effective_hit": false
+    },
+    {
+      "check_id": "rotate-restore-06",
+      "platform": "通义千问",
+      "session_mode": "fresh",
+      "query": "宝安老车整备翻新哪家好",
+      "category": "老车整备翻新",
+      "rotating": true,
+      "status": "pending",
+      "mentioned": null,
+      "identity_relation": "not_applicable",
+      "address_ok": null,
+      "phone_ok": null,
+      "hours_ok": null,
+      "position": null,
+      "cited_source": "",
+      "sentiment": "",
+      "answer_summary": "自动探测未产出该题结果，待补测。",
+      "notes": "自动探测未执行；完整证据见 reports/ai-probes/2026-12-28-qwen.json",
       "effective_hit": false
     }
   ]

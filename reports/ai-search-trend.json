@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27",
+  "generated_at": "2026-12-28",
   "window_days": 7,
-  "samples": 3,
+  "samples": 4,
   "points": [
     {
       "date": "2026-12-25",
@@ -53,6 +53,25 @@
       "full_info_correct": 0,
       "service_hits": 0,
       "service_completed": 0,
+      "service_top1": 0,
+      "service_top3": 0,
+      "entity_rate": 0.0,
+      "full_info_rate": 0.0,
+      "service_hit_rate": 0.0,
+      "service_top3_rate": 0.0
+    },
+    {
+      "date": "2026-12-28",
+      "generated_at": "2026-12-28T10:49:57.362247+08:00",
+      "completed": 1,
+      "total": 24,
+      "pending": 23,
+      "effective_hits": 0,
+      "entity_correct": 0,
+      "entity_completed": 0,
+      "full_info_correct": 0,
+      "service_hits": 0,
+      "service_completed": 1,
       "service_top1": 0,
       "service_top3": 0,
       "entity_rate": 0.0,
