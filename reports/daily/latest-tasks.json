@@ -154,22 +154,6 @@
     "requires_confirmation": true
   },
   {
-    "id": "service-底盘与老车整备",
-    "priority": "P1",
-    "action": "补充“底盘与老车整备”真实案例和可引用内容，使本店进入推荐候选。",
-    "category": "底盘与老车整备",
-    "platforms": [
-      "元宝"
-    ],
-    "sources": [
-      "平台检索引用"
-    ],
-    "check_ids": [
-      "guard-chassis-restore"
-    ],
-    "requires_confirmation": false
-  },
-  {
     "id": "platform-58",
     "priority": "P2",
     "action": "维护商家资料、服务项目和本地服务范围",

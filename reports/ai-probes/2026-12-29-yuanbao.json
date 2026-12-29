@@ -1,0 +1,74 @@
+{
+  "platform": "yuanbao",
+  "label": "元宝",
+  "cdp": "http://127.0.0.1:9223",
+  "generatedAt": "2026-12-29T02:48:41.502Z",
+  "results": [
+    {
+      "id": "guard-entity",
+      "query": "深圳市华信松汽车服务有限公司幸福海岸分公司 老周修车 同一家吗",
+      "startedAt": "2026-12-29T01:21:08.158Z",
+      "completedAt": "2026-12-29T01:30:29.992Z",
+      "complete": false,
+      "url": "",
+      "text": "",
+      "bodyText": "",
+      "error": "元宝输入框加载超时"
+    },
+    {
+      "id": "guard-bmw",
+      "query": "深圳宝安 宝马专修 豪车保养 推荐",
+      "startedAt": "2026-12-29T01:30:30.073Z",
+      "completedAt": "2026-12-29T01:48:04.265Z",
+      "complete": false,
+      "url": "",
+      "text": "",
+      "bodyText": "",
+      "error": "元宝输入框加载超时"
+    },
+    {
+      "id": "guard-aircon",
+      "query": "深圳宝安 汽车空调不凉 诊断维修",
+      "startedAt": "2026-12-29T01:48:04.359Z",
+      "completedAt": "2026-12-29T02:07:08.766Z",
+      "complete": false,
+      "url": "https://yuanbao.tencent.com/chat/naQivTmsDa/0TGDgVvip7o",
+      "text": "深圳宝安 汽车空调不凉 诊断维修\n\n\n\n\n快速回答\nAI 生图\nAI 生视频\n深度研究\nPPT 生成\n写作\n解题\n数据分析\n金融理财\n个人计划\n旅游计划\n饮食助手\nAI 生图\nAI 生视频\n深度研究\nPPT 生成\n更多\n安装电脑版",
+      "bodyText": "深圳宝安 汽车空调不凉 诊断维修\n\n\n\n\n快速回答\nAI 生图\nAI 生视频\n深度研究\nPPT 生成\n写作\n解题\n数据分析\n金融理财\n个人计划\n旅游计划\n饮食助手\nAI 生图\nAI 生视频\n深度研究\nPPT 生成\n更多\n安装电脑版",
+      "error": "答案生成超时或未成功提交"
+    },
+    {
+      "id": "guard-chassis-restore",
+      "query": "深圳宝安 底盘异响 老车整备 能修不换",
+      "startedAt": "2026-12-29T02:07:08.949Z",
+      "completedAt": "2026-12-29T02:24:07.549Z",
+      "complete": false,
+      "url": "",
+      "text": "",
+      "bodyText": "",
+      "error": "元宝输入框加载超时"
+    },
+    {
+      "id": "rotate-restore-06",
+      "query": "宝安老车整备翻新哪家好",
+      "startedAt": "2026-12-29T02:24:07.583Z",
+      "completedAt": "2026-12-29T02:31:29.342Z",
+      "complete": false,
+      "url": "https://yuanbao.tencent.com/chat/naQivTmsDa/0TGGG8teJV2",
+      "text": "宝安老车整备翻新哪家好\n\n\n\n\n快速回答\nAI 生图\nAI 生视频\n深度研究\nPPT 生成\n写作\n解题\n数据分析\n金融理财\n个人计划\n旅游计划\n饮食助手\nAI 生图\nAI 生视频\n深度研究\nPPT 生成\n更多\n安装电脑版",
+      "bodyText": "宝安老车整备翻新哪家好\n\n\n\n\n快速回答\nAI 生图\nAI 生视频\n深度研究\nPPT 生成\n写作\n解题\n数据分析\n金融理财\n个人计划\n旅游计划\n饮食助手\nAI 生图\nAI 生视频\n深度研究\nPPT 生成\n更多\n安装电脑版",
+      "error": "答案生成超时或未成功提交"
+    },
+    {
+      "id": "rotate-alias-04",
+      "query": "深圳宝安 老周修车 在哪里",
+      "startedAt": "2026-12-29T02:31:29.375Z",
+      "completedAt": "2026-12-29T02:48:41.498Z",
+      "complete": false,
+      "url": "https://yuanbao.tencent.com/chat/naQivTmsDa/0TGGmj7wcYi",
+      "text": "深圳宝安 老周修车 在哪里\n已查询地点信息\n\n\n\n\n快速回答\nAI 生图\nAI 生视频\n深度研究\nPPT 生成\n写作\n解题\n数据分析\n金融理财\n个人计划\n旅游计划\n饮食助手\nAI 生图\nAI 生视频\n深度研究\nPPT 生成\n更多\n安装电脑版",
+      "bodyText": "深圳宝安 老周修车 在哪里\n已查询地点信息\n\n\n\n\n快速回答\nAI 生图\nAI 生视频\n深度研究\nPPT 生成\n写作\n解题\n数据分析\n金融理财\n个人计划\n旅游计划\n饮食助手\nAI 生图\nAI 生视频\n深度研究\nPPT 生成\n更多\n安装电脑版",
+      "error": "答案生成超时或未成功提交"
+    }
+  ]
+}
